@@ -1,29 +1,45 @@
-# Cloudflare Pages redirects for the production build (copied to out-prod/_redirects by `node assemble.js --prod`).
-# Format: <from> <to> <status>. Keep specific rules above general ones.
+/services/google-ads /services/meta-ads/ 301
+/services/google-ads/ /services/meta-ads/ 301
+/gyms /services/ 301
+/gyms/ /services/ 301
+/gyms/group-fitness /gyms/bootcamp/ 301
+/gyms/group-fitness/ /gyms/bootcamp/ 301
+/gyms/24-hour / 301
+/gyms/24-hour/ / 301
+/gyms/personal-training / 301
+/gyms/personal-training/ / 301
+/resources /blog/ 301
+/resources/ /blog/ 301
+/tools/gym-marketing-budget-calculator /blog/ 301
+/tools/gym-marketing-budget-calculator/ /blog/ 301
+/blog/gym-facebook-ads-cost-per-lead-benchmark /blog/facebook-ads-for-gyms/ 301
+/blog/gym-facebook-ads-cost-per-lead-benchmark/ /blog/facebook-ads-for-gyms/ 301
+/lp/free-trial /book/ 301
+/lp/free-trial/ /book/ 301
+/testimonials /case-studies/ 301
+/testimonials/ /case-studies/ 301
+/client-wins /case-studies/ 301
+/client-wins/ /case-studies/ 301
+/free-stuff /blog/ 301
+/free-stuff/ /blog/ 301
+/careers /about/ 301
+/careers/ /about/ 301
+/sitemap-pages.xml /sitemap.xml 301
+/sitemap-services.xml /sitemap.xml 301
+/sitemap-blog.xml /sitemap.xml 301
+/sitemap-case-studies.xml /sitemap.xml 301
+/offer.html /offer/ 301
 
-# Old case-study pages (unlinked + noindex on the old site) -> their card on the Results hub
-/case-studies/hiitcore-fitness/ /case-studies/#hiitcore-fitness 301
-/case-studies/hiitcore-fitness /case-studies/#hiitcore-fitness 301
-/case-studies/muv-the-gym/ /case-studies/#muv-the-gym 301
-/case-studies/muv-the-gym /case-studies/#muv-the-gym 301
-/case-studies/crossfit-shelby/ /case-studies/#crossfit-shelby 301
-/case-studies/crossfit-shelby /case-studies/#crossfit-shelby 301
-/case-studies/puravida-fitness/ /case-studies/#puravida-fitness 301
-/case-studies/puravida-fitness /case-studies/#puravida-fitness 301
-
-# Retired service page (v3, 2026-09-25): organic social is no longer a standalone service
+# Carried over from the previous site
+/case-studies/crossfit-shelby/ /case-studies/ 301
+/case-studies/crossfit-shelby /case-studies/ 301
+/case-studies/puravida-fitness/ /case-studies/ 301
+/case-studies/puravida-fitness /case-studies/ 301
 /services/organic-social/ /services/ 301
 /services/organic-social /services/ 301
-
-# Legal pages moved from .html files to folders
 /privacy-policy.html /privacy-policy/ 301
 /terms-of-service.html /terms-of-service/ 301
-
-# Carried over from the old site (nava-marketing-website/src/static/_redirects)
 /pricing /services/ 301
 /pricing/ /services/ 301
-/sitemap-pages.xml /sitemap.xml 301
-/sitemap-blog.xml /sitemap.xml 301
-/sitemap-services.xml /sitemap.xml 301
-/sitemap-case-studies.xml /sitemap.xml 301
+/booking-confirmation.html /booking-confirmation/ 301
 /assets/images/vid4.MP4 /assets/images/vid4.mp4 301
