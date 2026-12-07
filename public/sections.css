@@ -362,6 +362,10 @@
   .gp-niche--a .logos{justify-content:space-between;gap:6px}
 }
 
+.gp-niche--a .g-setup{isolation:isolate}
+.gp-niche--a .g-setup span+span::before{z-index:-1}
+.gp-niche--a .g-setup svg{z-index:1;box-sizing:border-box}
+
 
 .gp-offer--d{background:linear-gradient(180deg,#050506,#000 150px,#000 calc(100% - 150px),#050506)}
 .gp-offer--d::before,.gp-offer--d::after{content:"";position:absolute;left:50%;width:min(1120px,calc(100% - 44px));height:1px;transform:translateX(-50%);pointer-events:none}
