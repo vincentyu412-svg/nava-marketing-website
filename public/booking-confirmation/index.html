@@ -208,6 +208,43 @@ body.pg .p-booking-confirmation-hero h1{font-size:clamp(40px,5.9vw,96px)}
 @media (prefers-reduced-motion:reduce){
   .p-booking-confirmation-play,.p-booking-confirmation-play i,.p-booking-confirmation-cal{transition:none}
 }
+
+/*obvious*/
+body.pg .p-booking-confirmation-play{background:linear-gradient(180deg,rgba(12,6,10,.5),rgba(12,6,10,.72))}
+body.pg .p-booking-confirmation-play i{top:44%;width:34%;background:#fff;box-shadow:0 20px 44px -14px rgba(0,0,0,.8),0 0 0 10px rgba(255,255,255,.2),0 0 0 22px rgba(255,255,255,.09);animation:p-booking-confirmation-pulse 2.2s ease-in-out infinite}
+body.pg .p-booking-confirmation-play i::before{border-width:17px 0 17px 28px;border-color:transparent transparent transparent #d42a4a}
+body.pg .p-booking-confirmation-play b{position:absolute;left:0;right:0;top:calc(44% + 21%);font-size:clamp(20px,2.1vw,26px);line-height:1.1;font-weight:800;letter-spacing:-.03em;color:#fff;text-align:center}
+body.pg .p-booking-confirmation-play span{top:auto;bottom:7%;background:rgba(255,255,255,.16);color:#fff}
+@keyframes p-booking-confirmation-pulse{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.06)}}
+@media (prefers-reduced-motion:reduce){body.pg .p-booking-confirmation-play i{animation:none}}
+body.pg .p-booking-confirmation-before .p-booking-confirmation-pair{align-items:center}
+body.pg .p-booking-confirmation-chat{max-width:24em;font-size:clamp(21px,2.2vw,30px);line-height:1.25;font-weight:600;letter-spacing:-.03em;color:#16101a}
+@media (max-width:640px){body.pg .p-booking-confirmation-play b{font-size:22px}}
+
+/*cals*/
+body.pg .p-booking-confirmation-slot{display:block}
+body.pg .p-booking-confirmation-when{margin:0;padding:0;border-radius:0;background:none;color:#f5f5f7;font-size:clamp(22px,2.2vw,30px);line-height:1.15;font-weight:700;letter-spacing:-.03em}
+body.pg .p-booking-confirmation-when small{display:block;margin-bottom:6px;font-size:12.5px;line-height:1;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ff8a9c}
+body.pg .p-booking-confirmation-when b{font-weight:inherit}
+body.pg .p-booking-confirmation-cals{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+body.pg .p-booking-confirmation-cal{min-height:52px;padding:0 22px 0 18px;border:1.5px solid rgba(255,255,255,.5);font-size:16.5px;font-weight:700;color:#f5f5f7}
+body.pg .p-booking-confirmation-cal svg{width:21px;height:21px;stroke:currentColor}
+body.pg .p-booking-confirmation-cal--main{border-color:#f5f5f7;background:#f5f5f7;color:#16101a;box-shadow:0 16px 34px -16px rgba(0,0,0,.8)}
+body.pg .p-booking-confirmation-cal--main svg{stroke:#d42a4a}
+@media (max-width:640px){
+  body.pg .p-booking-confirmation-when{font-size:21px}
+  body.pg .p-booking-confirmation-cals{margin-top:12px;gap:8px}
+  body.pg .p-booking-confirmation-cal{min-height:48px;padding:0 16px 0 14px;font-size:15.5px}
+}
+
+@media (max-width:640px){
+  body.pg .p-booking-confirmation-wide{display:none}
+  body.pg .p-booking-confirmation-when{font-size:19px}
+  body.pg .p-booking-confirmation-cals{flex-wrap:nowrap;gap:8px}
+  body.pg .p-booking-confirmation-cal{flex:1 1 0;justify-content:center;min-height:46px;padding:0 8px;gap:6px;font-size:14px;white-space:nowrap}
+  body.pg .p-booking-confirmation-cal svg{width:18px;height:18px;flex:none}
+  body.pg .p-booking-confirmation-copy .lead{display:none}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gympropel.com/#org","name":"GymPropel","alternateName":"Gym Propel","url":"https://gympropel.com/","email":"vincent@gympropel.com","logo":{"@type":"ImageObject","url":"https://gympropel.com/assets/apple-touch-icon.png","width":180,"height":180},"image":"https://gympropel.com/assets/og.jpg","description":"Gym marketing agency for independently owned gyms and studios across the USA and Canada: CrossFit, HIIT, bootcamp and strength gyms, plus Pilates and yoga studios.","knowsAbout":["Gym marketing","Gym lead generation","Facebook advertising for gyms","Lead follow-up","Gym websites"],"founder":{"@type":"Person","name":"Vincent"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"}]},{"@type":"WebSite","@id":"https://gympropel.com/#site","url":"https://gympropel.com/","name":"GymPropel","inLanguage":"en","publisher":{"@id":"https://gympropel.com/#org"}},{"@type":"WebPage","@id":"https://gympropel.com/booking-confirmation/","url":"https://gympropel.com/booking-confirmation/","name":"You're Booked: Watch This Before Your Call | GymPropel","description":"Your free 15-minute call with Vincent is booked. Watch the 4-minute video first, then see what happens on the call and how the VIP 15-Day Test Drive starts.","isPartOf":{"@id":"https://gympropel.com/#site"},"about":{"@id":"https://gympropel.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gympropel.com/"},{"@type":"ListItem","position":2,"name":"Apply","item":"https://gympropel.com/book/"},{"@type":"ListItem","position":3,"name":"Booked","item":"https://gympropel.com/booking-confirmation/"}]}]}</script>
 </head>
@@ -234,28 +271,24 @@ body.pg .p-booking-confirmation-hero h1{font-size:clamp(40px,5.9vw,96px)}
       <span class="pg-eyebrow">Call booked</span>
       <h1>You're booked. <span class="grad">Watch this first.</span></h1>
       <div class="p-booking-confirmation-slot" data-bc-slot hidden>
-        <p class="p-booking-confirmation-when" data-bc-when hidden></p>
-        <a class="p-booking-confirmation-cal" data-bc-cal target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Add to calendar</a>
+        <p class="p-booking-confirmation-when"><small>Your call</small><b data-bc-when hidden></b></p>
+        <div class="p-booking-confirmation-cals" data-bc-cals hidden>
+          <a class="p-booking-confirmation-cal p-booking-confirmation-cal--main" data-bc-cal target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg><span class="p-booking-confirmation-wide">Add to&nbsp;</span>Google Calendar</a>
+          <a class="p-booking-confirmation-cal" data-bc-ics download="gympropel-call.ics"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Apple or Outlook</a>
+        </div>
       </div>
-      <p class="lead"><span data-bc-thanks></span>The video takes about 4 minutes and covers what the call is about.</p>
+      <p class="lead"><span data-bc-thanks></span>Press play. The video takes about 4 minutes and covers what the call is about.</p>
     </div>
     <div class="p-booking-confirmation-player" data-bc-player>
       <video class="p-booking-confirmation-video" data-bc-video controls playsinline preload="none" poster="/assets/vsl-poster.jpg" width="720" height="1280" aria-label="How GymPropel adds members to a gym, a 4-minute video to watch before your call" src="https://images.gympropel.com/agency/vsl/gympropel-vsl.mp4"></video>
-      <button class="p-booking-confirmation-play" data-bc-play type="button" aria-label="Play the video (4 minutes)" hidden><i aria-hidden="true"></i><span aria-hidden="true">4 min · sound on</span></button>
+      <button class="p-booking-confirmation-play" data-bc-play type="button" aria-label="Play the video (4 minutes)" hidden><i aria-hidden="true"></i><b aria-hidden="true">Watch the video</b><span aria-hidden="true">4 min · sound on</span></button>
     </div>
   </div>
 </section>
 <section class="light p-booking-confirmation-before">
   <div class="in p-booking-confirmation-pair">
-    <div>
-      <h2>Before the call. <span class="grad">Have these in mind.</span></h2>
-      <p class="p-booking-confirmation-ease">Nothing to prepare and nothing to pay.</p>
-    </div>
-    <ul class="p-booking-confirmation-know">
-      <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="11" r="4.5"/><path d="M3.5 26c.6-5 4-8 8.5-8s7.9 3 8.5 8"/><circle cx="23" cy="12.5" r="3.2"/><path d="M23.5 19.2c3 .5 4.6 2.8 5 6.3"/></svg><span>Roughly how many members you have now.</span></li>
-      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h11l13 13-10 10L4 14z"/><circle cx="10" cy="11" r="1.8"/></svg><span>The offer you give new people today.</span></li>
-      <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6.5" width="24" height="21" rx="4.5"/><path d="M4 13h24M10.5 3.5v6M21.5 3.5v6M11 20.5l3.5 3.5 6.5-7"/></svg><span>The booking software you use. We plug into it.</span></li>
-    </ul>
+    <h2>Before the call. <span class="grad">Nothing to prepare.</span></h2>
+    <p class="p-booking-confirmation-chat">It's a casual chat to see if we can help your gym. Nothing to prepare and nothing to pay.</p>
   </div>
 </section>
 <section class="wine p-booking-confirmation-next">
@@ -428,10 +461,18 @@ body.pg .p-booking-confirmation-hero h1{font-size:clamp(40px,5.9vw,96px)}
     return CALENDAR_URL + '?' + query.toString();
   }
 
+  function icsHref(start) {
+    var end = new Date(start.getTime() + SLOT_MINUTES * MINUTE_MS);
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//GymPropel//Booking//EN', 'BEGIN:VEVENT', 'UID:' + utcStamp(start) + '@gympropel.com', 'DTSTAMP:' + utcStamp(new Date()), 'DTSTART:' + utcStamp(start), 'DTEND:' + utcStamp(end), 'SUMMARY:' + EVENT_TITLE, 'DESCRIPTION:' + EVENT_DETAILS.replace(/[,;]/g, function (c) { return '\\' + c; }), 'END:VEVENT', 'END:VCALENDAR'];
+    return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
+  }
+
   function setUpSlot() {
     var slotEl = document.querySelector('[data-bc-slot]');
     var whenEl = document.querySelector('[data-bc-when]');
     var calEl = document.querySelector('[data-bc-cal]');
+    var icsEl = document.querySelector('[data-bc-ics]');
+    var calsEl = document.querySelector('[data-bc-cals]');
     var thanksEl = document.querySelector('[data-bc-thanks]');
     if (!slotEl || !whenEl || !calEl || !thanksEl) return;
     var params;
@@ -467,7 +508,8 @@ body.pg .p-booking-confirmation-hero h1{font-size:clamp(40px,5.9vw,96px)}
     whenEl.hidden = false;
     if (instant) {
       calEl.href = calendarHref(instant);
-      calEl.hidden = false;
+      if (icsEl) icsEl.href = icsHref(instant);
+      if (calsEl) calsEl.hidden = false;
     }
     slotEl.hidden = false;
   }
