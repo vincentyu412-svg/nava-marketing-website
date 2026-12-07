@@ -1,73 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>GymPropel Blog</title>
-  <subtitle>Gym marketing guides, scripts and templates for gym owners.</subtitle>
+  <title>GymPropel blog</title>
+  <subtitle>Plain answers on gym marketing for owners of independent gyms and studios.</subtitle>
   <link href="https://gympropel.com/blog/"/>
   <link rel="self" href="https://gympropel.com/feed.xml"/>
   <id>https://gympropel.com/blog/</id>
-  <updated>2026-09-25T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
+  <author><name>GymPropel</name></author>
   <entry>
-    <title>Gym Facebook ads: what a lead actually costs.</title>
-    <link href="https://gympropel.com/blog/gym-facebook-ads-cost-per-lead-benchmark/"/>
-    <id>https://gympropel.com/blog/gym-facebook-ads-cost-per-lead-benchmark/</id>
-    <published>2026-09-22T00:00:00Z</published>
-    <updated>2026-09-22T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>Why every gym Facebook ads cost-per-lead benchmark contradicts the next, the seven things that actually move the number, and how to build one for your gym.</summary>
+    <title>Facebook ads for gyms: what to run, who to show it to, and what happens after the click</title>
+    <link href="https://gympropel.com/blog/facebook-ads-for-gyms/"/>
+    <id>https://gympropel.com/blog/facebook-ads-for-gyms/</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>A plain guide to Facebook and Instagram ads for independent gyms: the offer, the image, who should see it, where the click goes and what to do with the lead.</summary>
   </entry>
   <entry>
-    <title>Gym front desk sales script, word for word.</title>
-    <link href="https://gympropel.com/blog/gym-front-desk-sales-script/"/>
-    <id>https://gympropel.com/blog/gym-front-desk-sales-script/</id>
-    <published>2026-09-22T00:00:00Z</published>
-    <updated>2026-09-22T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>The full gym front desk sales script: the inbound enquiry call and the in-person intro, line by line, plus what to say to the four objections you hear most.</summary>
-  </entry>
-  <entry>
-    <title>Gym lead follow-up text templates: the whole cadence.</title>
-    <link href="https://gympropel.com/blog/gym-lead-follow-up-text-templates/"/>
-    <id>https://gympropel.com/blog/gym-lead-follow-up-text-templates/</id>
-    <published>2026-09-22T00:00:00Z</published>
-    <updated>2026-09-22T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>Copy-paste gym lead follow-up text templates for 5 minutes, 24 hours, 72 hours and day seven, plus the no-show sequence and a dormant lead re-engagement.</summary>
-  </entry>
-  <entry>
-    <title>Hire a gym marketing agency, or do it yourself?</title>
-    <link href="https://gympropel.com/blog/hire-gym-marketing-agency-or-diy/"/>
-    <id>https://gympropel.com/blog/hire-gym-marketing-agency-or-diy/</id>
-    <published>2026-09-22T00:00:00Z</published>
-    <updated>2026-09-22T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>An honest framework for deciding whether to hire a gym marketing agency, do it yourself, or hire nobody yet, written by an agency that turns gyms away.</summary>
-  </entry>
-  <entry>
-    <title>How to get more gym members</title>
+    <title>How to get more gym members: the three things that actually move the number</title>
     <link href="https://gympropel.com/blog/how-to-get-more-gym-members/"/>
     <id>https://gympropel.com/blog/how-to-get-more-gym-members/</id>
-    <published>2026-09-25T00:00:00Z</published>
-    <updated>2026-09-25T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>How to get more gym members without discounting: where new members come from, what to fix first, and the order to do it in, from a gym marketing team.</summary>
-  </entry>
-  <entry>
-    <title>Gym intro offers that convert</title>
-    <link href="https://gympropel.com/blog/gym-intro-offers-that-convert/"/>
-    <id>https://gympropel.com/blog/gym-intro-offers-that-convert/</id>
-    <published>2026-09-25T00:00:00Z</published>
-    <updated>2026-09-25T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>Gym intro offers compared: free trials, paid challenges and first sessions. What each one attracts, how each converts to a membership, and how to choose.</summary>
-  </entry>
-  <entry>
-    <title>Gym member retention past month six</title>
-    <link href="https://gympropel.com/blog/gym-member-retention/"/>
-    <id>https://gympropel.com/blog/gym-member-retention/</id>
-    <published>2026-09-25T00:00:00Z</published>
-    <updated>2026-09-25T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>Gym member retention starts before someone signs. What to track at month three and six, the early warning signs, and simple habits that keep members.</summary>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>More leads alone will not grow a gym. Membership moves when three things work together: local people ask, someone replies fast, and booked visits show up.</summary>
   </entry>
   <entry>
     <title>Google Business Profile for gyms</title>
@@ -75,7 +29,46 @@
     <id>https://gympropel.com/blog/google-business-profile-for-gyms/</id>
     <published>2026-09-25T00:00:00Z</published>
     <updated>2026-09-25T00:00:00Z</updated>
-    <author><name>Vincent Yu</name></author>
-    <summary>A Google Business Profile for gyms, set up properly: categories, photos, hours, reviews and posts, so you show up when locals search for a gym near them.</summary>
+    <summary>How to set up a Google Business Profile for a gym: name, category, hours, photos and reviews, so local people find you on Google Search and Google Maps.</summary>
+  </entry>
+  <entry>
+    <title>Gym intro offers that convert</title>
+    <link href="https://gympropel.com/blog/gym-intro-offers-that-convert/"/>
+    <id>https://gympropel.com/blog/gym-intro-offers-that-convert/</id>
+    <published>2026-09-25T00:00:00Z</published>
+    <updated>2026-09-25T00:00:00Z</updated>
+    <summary>Gym intro offers compared: free trial, paid intro, challenge and consultation. Who each one brings in, how to structure it, and how to turn it into members.</summary>
+  </entry>
+  <entry>
+    <title>Gym member retention past month six</title>
+    <link href="https://gympropel.com/blog/gym-member-retention/"/>
+    <id>https://gympropel.com/blog/gym-member-retention/</id>
+    <published>2026-09-25T00:00:00Z</published>
+    <updated>2026-09-25T00:00:00Z</updated>
+    <summary>Gym member retention starts in the first 90 days. Why members quit, the onboarding and check-ins that keep them, and how to measure it at months three and six.</summary>
+  </entry>
+  <entry>
+    <title>Gym front desk sales script, word for word</title>
+    <link href="https://gympropel.com/blog/gym-front-desk-sales-script/"/>
+    <id>https://gympropel.com/blog/gym-front-desk-sales-script/</id>
+    <published>2026-09-22T00:00:00Z</published>
+    <updated>2026-09-22T00:00:00Z</updated>
+    <summary>A gym front desk sales script written out in full: the inquiry call, the first visit, and what to say to the four objections your staff hear most often.</summary>
+  </entry>
+  <entry>
+    <title>Gym lead follow-up text templates: the whole cadence</title>
+    <link href="https://gympropel.com/blog/gym-lead-follow-up-text-templates/"/>
+    <id>https://gympropel.com/blog/gym-lead-follow-up-text-templates/</id>
+    <published>2026-09-22T00:00:00Z</published>
+    <updated>2026-09-22T00:00:00Z</updated>
+    <summary>Gym lead follow-up text templates you can copy: the first text, the same-day nudge, day one, day three and day seven, plus reminders and no-show texts.</summary>
+  </entry>
+  <entry>
+    <title>Hire a gym marketing agency, or do it yourself?</title>
+    <link href="https://gympropel.com/blog/hire-gym-marketing-agency-or-diy/"/>
+    <id>https://gympropel.com/blog/hire-gym-marketing-agency-or-diy/</id>
+    <published>2026-09-22T00:00:00Z</published>
+    <updated>2026-09-22T00:00:00Z</updated>
+    <summary>Should you hire a gym marketing agency or do it yourself? Three tests to run first, what each route costs you, and the questions to ask before you sign.</summary>
   </entry>
 </feed>
