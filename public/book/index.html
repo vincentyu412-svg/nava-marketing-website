@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..800&family=Geist:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="/inner.css">
+<link rel="stylesheet" href="/booking.css">
 <style>.slot{scroll-margin-top:84px}
 .foot{padding-bottom:56px}
 
@@ -157,102 +158,23 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
   .nav .buy .long{display:none}
 }
 </style>
-<style>.p-book-hero.pg-hero{padding-bottom:clamp(44px,6vh,64px)}
-.p-book-time,.p-book-call{scroll-margin-top:70px}
-
-.p-book-time .in{display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.6fr);gap:clamp(24px,4vw,64px);align-items:start}
-.p-book-time .who{display:flex;align-items:center;gap:18px}
-.p-book-time .who img{flex:none;width:112px;height:112px;border-radius:50%;object-fit:cover;object-position:56% 30%;box-shadow:0 0 0 4px #f6f1ea,0 0 0 6px #d42a4a}
-.p-book-time .who small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#d42a4a}
-.p-book-time .who b{display:block;margin-top:4px;font-size:clamp(34px,3.4vw,50px);line-height:1;font-weight:800;letter-spacing:-.055em;color:#16101a}
-.p-book-time .who span{display:block;margin-top:6px;font-size:16px;font-weight:600;color:#5d535b}
-.p-book-time dl{margin:clamp(22px,3.4vh,32px) 0 0;border-bottom:1px solid rgba(0,0,0,.14)}
-.p-book-time dl div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid rgba(0,0,0,.14)}
-.p-book-time dl div:first-child{border-top-color:rgba(0,0,0,.82)}
-.p-book-time dt{font-size:15px;font-weight:600;color:#5d535b}
-.p-book-time dd{margin:0;font-size:clamp(20px,1.9vw,26px);font-weight:700;letter-spacing:-.04em;color:#16101a}
-.p-book-time .note{margin-top:20px;font-size:16.5px;line-height:1.45;color:#5d535b}
-.p-book-time .note a{color:#16101a;font-weight:600;text-decoration:underline;text-decoration-color:#d42a4a;text-underline-offset:3px}
-.p-book-time .cal{padding:clamp(18px,2vw,28px);border-radius:30px;background:#fff;box-shadow:0 50px 80px -50px rgba(60,20,30,.45),0 0 0 1px rgba(0,0,0,.06)}
-.p-book-time .top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 24px;padding:4px 6px 0}
-.p-book-time .top h2{font-size:clamp(30px,3.3vw,48px);line-height:.98}
-.p-book-time .top p{font-size:15px;font-weight:650;color:#5d535b}
-.p-book-embed{margin-top:clamp(16px,2vh,22px)}
-.p-book-nojs{padding:22px 24px;border-radius:20px;background:#faf7f2;box-shadow:inset 0 0 0 1.5px rgba(22,16,26,.14);font-size:17px;font-weight:600;color:#16101a}
-.p-book-w{position:relative;padding:clamp(16px,2.2vw,30px);border-radius:22px;background:linear-gradient(165deg,#22121a,#0e0a0e);color:#f5f5f7}
-.p-book-w p{color:#b6aeb5}
-.p-book-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.p-book-demo{display:flex;align-items:center;gap:10px;margin-bottom:16px;padding:7px 14px 7px 7px;border-radius:999px;background:#ffd9b0;font-size:14px;line-height:1.2;font-weight:650}
-.p-book-w .p-book-demo{color:#1a0508}
-.p-book-demo b{flex:none;padding:5px 10px;border-radius:999px;background:#1a0508;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#ffd9b0}
-.p-book-steps{display:flex;align-items:center;gap:12px;margin:0 0 clamp(16px,2.4vh,24px);padding:0;list-style:none;font-size:15px;font-weight:650;letter-spacing:-.01em;color:#8d8790}
-.p-book-steps li{display:flex;align-items:center;gap:9px}
-.p-book-steps li+li::before{content:"";width:clamp(18px,4vw,56px);height:1.5px;margin-right:3px;background:rgba(255,255,255,.2)}
-.p-book-steps i{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);font-style:normal;font-size:13.5px;font-weight:800}
-.p-book-steps .is-on{color:#f5f5f7}
-.p-book-steps .is-on i{border-color:transparent;background:linear-gradient(120deg,#ff5d78,#ff9a62 70%,#ffd9b0);color:#1a0508}
-.p-book-steps .is-on+li::before,.p-book-steps .is-done+li::before{background:linear-gradient(90deg,#ff5d78,#ff9a62)}
-.p-book-form,.p-book-pick,.p-book-done{animation:p-book-in .5s var(--ease) both}
-@keyframes p-book-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.p-book-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px}
-.p-book-f label{display:block;margin-bottom:7px;font-size:13.5px;font-weight:650;color:#d9d2d6}
-.p-book-input{display:block;width:100%;height:54px;padding:0 16px;border-radius:14px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);font:inherit;font-size:17px;font-weight:500;letter-spacing:-.01em;color:#f5f5f7;transition:border-color .2s ease,background-color .2s ease}
-.p-book-input::placeholder{color:#7b7480;opacity:1}
-.p-book-input:hover{border-color:rgba(255,255,255,.34)}
-.p-book-input:focus{outline:2px solid rgba(255,154,98,.45);outline-offset:2px;border-color:#ff9a62;background:rgba(255,255,255,.09)}
-.p-book-f.is-error .p-book-input{border-color:#ff5d78}
-.p-book-err{display:block;min-height:20px;padding-top:3px;font-size:13px;line-height:1.3;font-weight:650;color:#ff8a9c}
-.p-book-act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:8px}
-.p-book-pick .p-book-act{margin-top:18px}
-.p-book-go{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:56px;padding:0 9px 0 28px;border:1.5px solid transparent;border-radius:999px;background:#f5f5f7;font-size:17px;font-weight:650;letter-spacing:-.01em;color:#0a0a0c;white-space:nowrap;cursor:pointer;transition:transform .3s var(--ease)}
-.p-book-go i{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:50%;background:linear-gradient(120deg,#d42a4a,#d4431c);font-style:normal;font-size:17px;font-weight:600;color:#fff;transition:transform .3s var(--ease)}
-.p-book-go:hover:not(:disabled){transform:translateY(-2px)}
-.p-book-go:hover:not(:disabled) i{transform:translateX(3px)}
-.p-book-go:focus-visible,.p-book-day:focus-visible,.p-book-slot:focus-visible,.p-book-edit:focus-visible,.p-book-retry:focus-visible,.p-book-tz select:focus-visible,.p-book-pickhead h3:focus-visible,.p-book-done:focus-visible{outline:2px solid #ffd9b0;outline-offset:3px}
-.p-book-go:focus-visible{border-radius:999px}
-.p-book-go:disabled{border-color:rgba(255,255,255,.24);background:none;color:#8d8790;cursor:not-allowed}
-.p-book-go:disabled i{background:rgba(255,255,255,.1);color:#8d8790}
-.p-book-go.is-busy{border-color:transparent;background:#f5f5f7;color:#0a0a0c;cursor:progress}
-.p-book-go.is-busy i{background:linear-gradient(120deg,#d42a4a,#d4431c);color:#fff;animation:p-book-pulse 1s ease-in-out infinite alternate}
-@keyframes p-book-pulse{to{opacity:.35}}
-.p-book-w .p-book-fine{flex:1 1 12em;font-size:14.5px;line-height:1.35;font-weight:500;color:#b6aeb5}
-.p-book-who{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 14px 12px 18px;border-radius:16px;background:rgba(255,255,255,.06)}
-.p-book-who p{min-width:0}
-.p-book-who small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ff8a9c}
-.p-book-who b{display:block;margin-top:2px;overflow:hidden;font-size:16.5px;font-weight:650;letter-spacing:-.02em;color:#f5f5f7;text-overflow:ellipsis;white-space:nowrap}
-.p-book-edit{flex:none;min-height:40px;padding:0 16px;border:1.5px solid rgba(255,255,255,.28);border-radius:999px;background:none;font-size:14.5px;font-weight:650;color:#f5f5f7;cursor:pointer}
-.p-book-edit:hover:not(:disabled){border-color:#ff9a62}
-.p-book-edit:disabled{opacity:.4;cursor:not-allowed}
-.p-book-pickhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;margin-top:18px}
-.p-book-pickhead h3{font-size:clamp(22px,2.1vw,28px);line-height:1.1;letter-spacing:-.04em;color:#f5f5f7;border-radius:8px}
-.p-book-tz{display:flex;align-items:center;gap:10px;min-width:0;font-size:14px;font-weight:600;color:#b6aeb5}
-.p-book-tz span{flex:none}
-.p-book-tz select{min-width:0;max-width:100%;height:42px;padding:0 12px;border-radius:12px;border:1.5px solid rgba(255,255,255,.2);background:#1a1016;font:inherit;font-size:16px;font-weight:600;color:#f5f5f7;cursor:pointer}
-.p-book-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,.8vw,10px);margin-top:14px}
-.p-book-day{display:flex;flex-direction:column;align-items:center;gap:1px;padding:11px 4px 10px;border-radius:16px;border:1.5px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07);color:#f5f5f7;cursor:pointer;transition:transform .25s var(--ease),border-color .2s ease}
-.p-book-day span{font-size:12px;line-height:1.2;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#ff8a9c}
-.p-book-day b{font-size:clamp(24px,2.4vw,32px);line-height:1.05;font-weight:800;letter-spacing:-.04em}
-.p-book-day small{font-size:12.5px;line-height:1.2;font-weight:600;color:#b6aeb5}
-.p-book-day:hover:not(:disabled),.p-book-slot:hover:not(:disabled){transform:translateY(-2px);border-color:#ff9a62}
-.p-book-day:disabled{border-style:dashed;border-color:rgba(255,255,255,.14);background:none;color:#6d6670;cursor:not-allowed}
-.p-book-day:disabled span,.p-book-day:disabled small{color:#6d6670}
-.p-book-day.is-on,.p-book-slot.is-on{border-color:transparent;background:linear-gradient(110deg,#ff5d78,#ff9a62 62%,#ffd9b0);color:#1a0508}
-.p-book-day.is-on span,.p-book-day.is-on small{color:#4a1218}
-.p-book-times{margin-top:12px;min-height:112px;max-height:236px;padding:2px;overflow-y:auto;overscroll-behavior:contain}
-.p-book-slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
-.p-book-slot{min-height:46px;padding:0 6px;border-radius:13px;border:1.5px solid rgba(255,255,255,.26);background:rgba(255,255,255,.07);font-size:15.5px;font-weight:650;letter-spacing:-.01em;color:#f5f5f7;white-space:nowrap;cursor:pointer;transition:transform .25s var(--ease),border-color .2s ease}
-.p-book-slot:disabled,.p-book-day.is-on:disabled{cursor:not-allowed}
-.p-book-pick.is-sending .p-book-slot:not(.is-on),.p-book-pick.is-sending .p-book-day:not(.is-on){opacity:.4}
-.p-book-pick.is-sending .p-book-day.is-on{border-style:solid}
-.p-book-pick.is-sending .p-book-day.is-on span,.p-book-pick.is-sending .p-book-day.is-on small{color:#4a1218}
-.p-book-note{display:grid;place-items:center;min-height:108px;padding:14px 18px;border-radius:16px;border:1.5px dashed rgba(255,255,255,.16);font-size:16px;font-weight:500;text-align:center}
-.p-book-w .p-book-note.is-fail{display:block;padding-top:28px;color:#ffd9b0}
-.p-book-retry{margin-left:6px;padding:0;border:0;background:none;font-weight:700;color:#f5f5f7;text-decoration:underline;text-decoration-color:#ff7a6a;text-underline-offset:4px;cursor:pointer}
-.p-book-done{display:flex;flex-direction:column;align-items:center;gap:10px;padding:clamp(14px,3vh,30px) 0 6px;text-align:center;border-radius:16px}
-.p-book-tick{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:linear-gradient(120deg,#ff5d78,#ff9a62 70%,#ffd9b0);color:#1a0508}
-.p-book-done h3{margin-top:6px;font-size:clamp(26px,2.8vw,38px);letter-spacing:-.045em;color:#f5f5f7}
-.p-book-w .p-book-when{font-size:clamp(19px,1.9vw,24px);line-height:1.2;font-weight:700;letter-spacing:-.03em;background:linear-gradient(100deg,#ff5d78,#ff9a62 60%,#ffd9b0);-webkit-background-clip:text;background-clip:text;color:transparent}
-.p-book-done .p-book-fine{flex:none;max-width:30em;margin-bottom:8px}
+<style>.p-book-hero.pg-hero{padding-bottom:clamp(44px,7vh,84px)}
+.p-book-hero::before{content:"";position:absolute;right:-14vw;top:-4%;width:78vw;height:108%;background:radial-gradient(closest-side,rgba(233,70,97,.24),rgba(255,138,92,.07) 58%,transparent);pointer-events:none}
+.p-book-hero .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-rows:auto 1fr;grid-template-areas:"intro card" "host card";column-gap:clamp(28px,4.6vw,76px);align-items:start}
+.p-book-intro{grid-area:intro}
+body.pg .p-book-hero h1{font-size:clamp(38px,4.5vw,68px)}
+.p-book-hero .lead{max-width:22em;font-size:clamp(18px,1.5vw,21px);line-height:1.35}
+.p-book-card{grid-area:card;padding:clamp(20px,2.2vw,30px);scroll-margin-top:104px}
+.p-book-mount:empty{min-height:352px}
+.p-book-host{grid-area:host;margin-top:clamp(24px,4vh,40px);padding-top:clamp(20px,3vh,28px);border-top:1px solid rgba(255,255,255,.14);max-width:31em}
+.p-book-vince{display:flex;align-items:center;gap:18px}
+.p-book-vince img{flex:none;width:76px;height:76px;margin-left:5px;border-radius:50%;object-fit:cover;object-position:56% 30%;box-shadow:0 0 0 3px #0b070c,0 0 0 5px #ff8168}
+.p-book-vince small{display:block;font-size:12.5px;line-height:1.2;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ff8a9c}
+.p-book-vince b{display:block;margin-top:4px;font-size:clamp(28px,2.6vw,38px);line-height:1;font-weight:800;letter-spacing:-.05em;color:#f5f5f7}
+.p-book-vince span{display:block;margin-top:5px;font-size:15.5px;line-height:1.3;font-weight:600;color:#b6aeb5}
+.p-book-fit{margin-top:18px;font-size:16px;line-height:1.45;color:#b6aeb5}
+.p-book-fit a{color:#f5f5f7;font-weight:600;text-decoration:underline;text-decoration-color:#ff7a6a;text-underline-offset:3px}
+.p-book-call{scroll-margin-top:70px}
 
 .p-book-agenda{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(20px,4vw,72px);align-items:center;margin-top:clamp(20px,3vh,36px)}
 .p-book-agenda .dial{perspective:1100px;display:grid;place-items:center}
@@ -320,24 +242,16 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
 .p-book-call .back{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:clamp(24px,3.6vh,36px);color:#f5f5f7}
 .p-book-call .back .pg-link{margin-top:0}
 
+@media (max-width:900px){
+  .p-book-hero .in{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"intro" "card" "host"}
+  body.pg .p-book-hero h1{font-size:clamp(34px,9.6vw,56px)}
+  .p-book-hero .lead{margin-top:14px;font-size:17px}
+  .p-book-card{margin-top:22px;padding:18px 16px 20px;border-radius:26px}
+  .p-book-mount:empty{min-height:540px}
+  .p-book-host{max-width:none}
+  .p-book-vince img{width:64px;height:64px}
+}
 @media (max-width:860px){
-  .p-book-time .in{grid-template-columns:minmax(0,1fr)}
-  .p-book-time .who img{width:84px;height:84px}
-  .p-book-time dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(0,0,0,.82)}
-  .p-book-time dl div{flex-direction:column;gap:2px;border-top:0;padding:12px 0}
-  .p-book-time dd{font-size:19px}
-  .p-book-time .note{margin-top:14px}
-  .p-book-time .cal{padding:12px;border-radius:26px}
-  .p-book-time .top{padding:8px 8px 0}
-  .p-book-fields{grid-template-columns:minmax(0,1fr);gap:6px}
-  .p-book-go{width:100%;justify-content:space-between}
-  .p-book-w .p-book-fine{flex-basis:100%}
-  .p-book-slots{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .p-book-slot{font-size:14.5px}
-  .p-book-tz{width:100%}
-  .p-book-tz select{flex:1}
-  .p-book-steps{font-size:14px;gap:8px}
-  .p-book-day span{font-size:11px;letter-spacing:.04em}
   .p-book-agenda{grid-template-columns:1fr;gap:6px}
   .p-book-agenda svg{width:250px}
   .p-book-agenda .r{grid-template-columns:38px minmax(0,1fr);gap:14px;padding:14px 16px}
@@ -365,85 +279,19 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
 <nav class="pg-crumbs" aria-label="Breadcrumb"><div class="in"><a href="/">Home</a><i aria-hidden="true">/</i><span aria-current="page">Apply</span></div></nav>
 <section class="pg-hero p-book-hero">
   <div class="in">
-    <span class="pg-eyebrow">VIP 15-Day Test Drive</span>
-    <h1>Apply for a spot. <span class="grad">It takes 15 minutes.</span></h1>
-    <p class="lead">It starts with a free gym marketing call with Vincent over Google Meet. No card, no contract, no deposit.</p>
-    <div class="links"><a class="pill pill--hot" href="#time">Pick a time</a><a class="pill pill--line" href="#call">What happens on the call</a></div>
-    <p class="pg-scarce"><i></i>Limited spots. One gym per market.</p>
-  </div>
-</section>
-<section class="light p-book-time" id="time">
-  <div class="in">
-    <div class="host">
-      <div class="who"><img src="/assets/vincent.webp" alt="Vincent, founder of GymPropel" width="112" height="112"><p><small>You'll talk to</small><b>Vincent</b><span>Founder, GymPropel</span></p></div>
-      <dl><div><dt>Length</dt><dd>15 minutes</dd></div><div><dt>Where</dt><dd>Google Meet</dd></div><div><dt>Cost</dt><dd>Free</dd></div></dl>
-      <p class="note">You deal with Vincent directly, starting with this call. If your gym is a fit, <a href="/offer/">the VIP 15-Day Test Drive</a> follows: $0 fee for 15 days.</p>
+    <div class="p-book-intro">
+      <span class="pg-eyebrow">VIP 15-Day Test Drive</span>
+      <h1>Apply for a spot. <span class="grad">It takes 15 minutes.</span></h1>
+      <p class="lead">It starts with a free gym marketing call with Vincent over Google Meet. No card, no contract, no deposit.</p>
     </div>
-    <div class="cal">
-      <div class="top"><h2>Pick a time. <span class="grad">Talk to Vincent.</span></h2><p>15 minutes · Google Meet · Free</p></div>
-      <div class="p-book-embed" data-embed="calendar">
-        <noscript><p class="p-book-nojs">Turn on JavaScript in your browser to pick a time for your call.</p></noscript>
-        <div class="p-book-w" data-book hidden>
-          <p class="p-book-demo" data-book-demo hidden><b>Preview</b>Nothing is sent. The times are samples.</p>
-          <ol class="p-book-steps" aria-label="Booking steps">
-            <li data-book-step="1"><i aria-hidden="true">1</i>Your details</li>
-            <li data-book-step="2"><i aria-hidden="true">2</i>Pick a time</li>
-          </ol>
-          <p class="p-book-sr" role="status" aria-live="polite" data-book-status></p>
-          <form class="p-book-form" data-book-form novalidate autocomplete="on" aria-label="Your details">
-            <div class="p-book-fields">
-              <div class="p-book-f">
-                <label for="book-fname">First name</label>
-                <input class="p-book-input" type="text" id="book-fname" name="first_name" autocomplete="given-name" placeholder="John" required aria-describedby="book-fname-err">
-                <span class="p-book-err" id="book-fname-err" aria-live="polite"></span>
-              </div>
-              <div class="p-book-f">
-                <label for="book-company">Gym / company name</label>
-                <input class="p-book-input" type="text" id="book-company" name="company_name" autocomplete="organization" placeholder="Iron Peak Fitness" required aria-describedby="book-company-err">
-                <span class="p-book-err" id="book-company-err" aria-live="polite"></span>
-              </div>
-              <div class="p-book-f">
-                <label for="book-email">Email</label>
-                <input class="p-book-input" type="email" id="book-email" name="email" autocomplete="email" inputmode="email" placeholder="john@ironpeakfitness.com" required aria-describedby="book-email-err">
-                <span class="p-book-err" id="book-email-err" aria-live="polite"></span>
-              </div>
-              <div class="p-book-f">
-                <label for="book-phone">Phone</label>
-                <input class="p-book-input" type="tel" id="book-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567" maxlength="14" required aria-describedby="book-phone-err">
-                <span class="p-book-err" id="book-phone-err" aria-live="polite"></span>
-              </div>
-            </div>
-            <div class="p-book-act">
-              <button class="p-book-go" type="submit"><span>Continue</span><i aria-hidden="true">→</i></button>
-              <p class="p-book-fine">Takes 30 seconds. Next you pick a time.</p>
-            </div>
-          </form>
-          <div class="p-book-pick" data-book-pick hidden>
-            <div class="p-book-who">
-              <p><small>Details saved</small><b data-book-who></b></p>
-              <button class="p-book-edit" type="button" data-book-edit>Edit</button>
-            </div>
-            <div class="p-book-pickhead">
-              <h3 tabindex="-1" data-book-pick-title>Pick a day, <span data-book-fname></span>.</h3>
-              <label class="p-book-tz"><span>Times shown in</span><select id="book-tz" aria-label="Your timezone"></select></label>
-            </div>
-            <div class="p-book-days" role="group" aria-label="Available days" data-book-days></div>
-            <p class="p-book-sr" data-book-times-label>Choose a day to see open times</p>
-            <div class="p-book-times" data-book-times></div>
-            <div class="p-book-act">
-              <button class="p-book-go" type="button" data-book-confirm disabled><span data-book-confirm-label>Pick a time first</span><i aria-hidden="true">→</i></button>
-              <p class="p-book-fine" data-book-summary></p>
-            </div>
-          </div>
-          <div class="p-book-done" data-book-done tabindex="-1" hidden>
-            <span class="p-book-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-            <h3>You're booked, <span data-book-done-name></span>.</h3>
-            <p class="p-book-when" data-book-done-when></p>
-            <p class="p-book-fine">This is the preview, so nothing was sent and no call was booked. On the live site this step opens the confirmation page.</p>
-            <button class="p-book-edit" type="button" data-book-again>Run the preview again</button>
-          </div>
-        </div>
-      </div>
+    <div class="bk-stage p-book-card" id="time">
+      <noscript><p class="bk-nojs">Turn on JavaScript in your browser to pick a time for your call.</p></noscript>
+      <div class="p-book-mount" data-bk-inline></div>
+    </div>
+    <div class="p-book-host">
+      <div class="p-book-vince"><img src="/assets/vincent.webp" alt="Vincent, founder of GymPropel" width="112" height="112"><p><small>You'll talk to</small><b>Vincent</b><span>Founder, GymPropel</span></p></div>
+      <p class="p-book-fit">If your gym is a fit, <a href="/offer/">the VIP 15-Day Test Drive</a> follows: $0 fee for 15 days.</p>
+      <p class="pg-scarce"><i></i>Limited spots. One gym per market.</p>
     </div>
   </div>
 </section>
@@ -472,7 +320,7 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
         <li><button type="button" class="r r4" data-step="4"><i>4</i><span><b>You pick a start date.</b><em>Campaigns go live within days. Your 15 days count from the day your ads go live.</em></span></button></li>
       </ol>
     </div>
-    <p class="back"><a class="pill pill--hot" href="#time">Pick a time</a><a class="pg-link" href="/process/">See what happens after the call</a></p>
+    <p class="back"><a class="pill pill--hot" href="/book/#time">Apply for a spot</a><a class="pg-link" href="/process/">See what happens after the call</a></p>
   </div>
 </section>
 
@@ -506,619 +354,99 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
   </div>
 </footer>
 <script src="/base.js"></script>
+<template id="bk-widget-tpl">
+<div class="bk-w" data-book hidden>
+  <p class="bk-demo" data-book-demo hidden><b>Preview</b>Nothing is sent. The times are samples.</p>
+  <ol class="bk-steps" aria-label="Booking steps">
+    <li data-book-step="1"><i aria-hidden="true">1</i>Your details</li>
+    <li data-book-step="2"><i aria-hidden="true">2</i>Pick a time</li>
+  </ol>
+  <p class="bk-sr" role="status" aria-live="polite" data-book-status></p>
+  <form class="bk-form" data-book-form novalidate autocomplete="on" aria-label="Your details">
+    <div class="bk-fields">
+      <div class="bk-f">
+        <label for="book-fname">First name</label>
+        <input class="bk-input" type="text" id="book-fname" name="first_name" autocomplete="given-name" placeholder="John" required aria-describedby="book-fname-err">
+        <span class="bk-err" id="book-fname-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-company">Gym / company name</label>
+        <input class="bk-input" type="text" id="book-company" name="company_name" autocomplete="organization" placeholder="Iron Peak Fitness" required aria-describedby="book-company-err">
+        <span class="bk-err" id="book-company-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-email">Email</label>
+        <input class="bk-input" type="email" id="book-email" name="email" autocomplete="email" inputmode="email" placeholder="john@ironpeakfitness.com" required aria-describedby="book-email-err">
+        <span class="bk-err" id="book-email-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-phone">Phone</label>
+        <input class="bk-input" type="tel" id="book-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567" maxlength="14" required aria-describedby="book-phone-err">
+        <span class="bk-err" id="book-phone-err" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="bk-act">
+      <button class="bk-go" type="submit"><span>Continue</span><i aria-hidden="true">→</i></button>
+      <p class="bk-fine">Takes 30 seconds. Next you pick a time.</p>
+    </div>
+  </form>
+  <div class="bk-pick" data-book-pick hidden>
+    <div class="bk-who">
+      <p><small>Details saved</small><b data-book-who></b></p>
+      <button class="bk-edit" type="button" data-book-edit>Edit</button>
+    </div>
+    <div class="bk-pickhead">
+      <h3 tabindex="-1" data-book-pick-title>Pick a day, <span data-book-fname></span>.</h3>
+      <label class="bk-tz"><span>Times shown in</span><select id="book-tz" aria-label="Your timezone"></select></label>
+    </div>
+    <div class="bk-days" role="group" aria-label="Available days" data-book-days></div>
+    <p class="bk-sr" data-book-times-label>Choose a day to see open times</p>
+    <div class="bk-times" data-book-times></div>
+    <div class="bk-act">
+      <button class="bk-go" type="button" data-book-confirm disabled><span data-book-confirm-label>Pick a time first</span><i aria-hidden="true">→</i></button>
+      <p class="bk-fine" data-book-summary></p>
+    </div>
+  </div>
+  <div class="bk-done" data-book-done tabindex="-1" hidden>
+    <span class="bk-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <h3>You're booked, <span data-book-done-name></span>.</h3>
+    <p class="bk-when" data-book-done-when></p>
+    <p class="bk-fine">This is the preview, so nothing was sent and no call was booked. On the live site this step opens the confirmation page.</p>
+    <button class="bk-edit" type="button" data-book-again>Run the preview again</button>
+  </div>
+</div>
+</template>
+<template id="bk-modal-tpl">
+<dialog class="bk-modal" role="dialog" aria-modal="true" aria-labelledby="bk-modal-title" aria-describedby="bk-modal-sub">
+  <div class="bk-panel bk-stage">
+    <button class="bk-x" type="button" aria-label="Close" data-bk-close><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <div class="bk-head">
+      <h2 class="bk-title" id="bk-modal-title" tabindex="-1">Apply for a spot. <span>Talk to Vincent.</span></h2>
+    </div>
+    <div class="bk-scroll" data-bk-scroll>
+      <p class="bk-sub" id="bk-modal-sub"><img src="/assets/vincent.webp" alt="" width="44" height="44"><span>A free 15-minute call with Vincent on Google Meet. No card, no contract.</span></p>
+      <div class="bk-mount" data-bk-mount></div>
+    </div>
+  </div>
+</dialog>
+</template>
+<script src="/booking.js"></script>
 <script>(function () {
-  var BOOKING_CONFIG = {
-    leadWebhookUrl: 'https://services.leadconnectorhq.com/hooks/nVhSHqctd2GUZqYd8AVQ/webhook-trigger/EXW6TiSKuP7lK2G7a2Es',
-    scheduleWebhookUrl: 'https://services.leadconnectorhq.com/hooks/nVhSHqctd2GUZqYd8AVQ/webhook-trigger/lxdUf6eyYJrpRZwQI6Rl',
-    busyUrl: '/api/busy',
-    busyFallbackAppsScriptUrl: 'https://script.google.com/macros/s/AKfycbzl5dD_3WOxEBxjp9naQoxvSxSTSdMZ3jo8Eu2XllRKKzM1xwobGnqd8rEoy9OKZNHj/exec',
-    confirmationPath: '/booking-confirmation',
-    productionHosts: ['gympropel.com', 'www.gympropel.com'],
-    pixelContentName: 'Scale Booking Widget',
-    calendarTimeZone: 'America/New_York',
-    firstSlotHour: 1,
-    lastSlotHour: 23,
-    slotMinutes: 30,
-    daysAhead: 4,
-    leadTimeMs: 60 * 60 * 1000,
-    busyTimeoutMs: 5000,
-    busyFallbackTimeoutMs: 15000,
-    busyStaleAfterSeconds: 60,
-    busyRefreshDelayMs: 4000,
-    busyRefreshTimeoutMs: 10000,
-    busyRefreshTries: 4,
-    redirectCapMs: 3300,
-    timeZones: [
-      { value: 'Pacific/Honolulu', label: 'Hawaii (HT)' },
-      { value: 'America/Anchorage', label: 'Alaska (AKT)' },
-      { value: 'America/Los_Angeles', label: 'Pacific (PT)' },
-      { value: 'America/Phoenix', label: 'Arizona (MST)' },
-      { value: 'America/Denver', label: 'Mountain (MT)' },
-      { value: 'America/Chicago', label: 'Central (CT)' },
-      { value: 'America/New_York', label: 'Eastern (ET)' },
-      { value: 'America/Halifax', label: 'Atlantic (AT)' },
-      { value: 'Europe/London', label: 'London (GMT/BST)' },
-      { value: 'Europe/Paris', label: 'Central Europe (CET)' },
-      { value: 'Asia/Dubai', label: 'Dubai (GST)' },
-      { value: 'Asia/Kolkata', label: 'India (IST)' },
-      { value: 'Asia/Shanghai', label: 'China (CST)' },
-      { value: 'Asia/Tokyo', label: 'Japan (JST)' },
-      { value: 'Australia/Sydney', label: 'Sydney (AEST)' }
-    ]
-  };
-
-  function initAgenda() {
-    var agenda = document.querySelector('.p-book-agenda');
-    if (!agenda) return;
-    var rows = Array.prototype.slice.call(agenda.querySelectorAll('.r'));
-    var parts = Array.prototype.slice.call(agenda.querySelectorAll('.seg'));
-    function light(step) {
-      agenda.setAttribute('data-on', step);
-      rows.forEach(function (row) {
-        row.setAttribute('aria-pressed', row.dataset.step === step ? 'true' : 'false');
-      });
-    }
-    rows.concat(parts).forEach(function (el) {
-      ['pointerenter', 'focus', 'click'].forEach(function (name) {
-        el.addEventListener(name, function () { light(el.dataset.step); });
-      });
+  var agenda = document.querySelector('.p-book-agenda');
+  if (!agenda) return;
+  var rows = Array.prototype.slice.call(agenda.querySelectorAll('.r'));
+  var parts = Array.prototype.slice.call(agenda.querySelectorAll('.seg'));
+  function light(step) {
+    agenda.setAttribute('data-on', step);
+    rows.forEach(function (row) {
+      row.setAttribute('aria-pressed', row.dataset.step === step ? 'true' : 'false');
     });
   }
-
-  function initBooking() {
-    var CFG = BOOKING_CONFIG;
-    var root = document.querySelector('[data-book]');
-    if (!root) return;
-    var LIVE = CFG.productionHosts.indexOf(window.location.hostname) !== -1;
-    var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-    var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-    var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-    function q(sel) { return root.querySelector(sel); }
-    var form = q('[data-book-form]');
-    var pick = q('[data-book-pick]');
-    var done = q('[data-book-done]');
-    var statusEl = q('[data-book-status]');
-    var phone = q('#book-phone');
-    var daysEl = q('[data-book-days]');
-    var timesEl = q('[data-book-times]');
-    var timesLabel = q('[data-book-times-label]');
-    var tzSelect = q('#book-tz');
-    var confirmBtn = q('[data-book-confirm]');
-    var confirmLabel = q('[data-book-confirm-label]');
-    var summaryEl = q('[data-book-summary]');
-    var whoEl = q('[data-book-who]');
-    var fnameEl = q('[data-book-fname]');
-    var inputs = Array.prototype.slice.call(form.querySelectorAll('.p-book-input'));
-
-    var slotTimes = [];
-    for (var h = CFG.firstSlotHour; h <= CFG.lastSlotHour; h++) {
-      for (var m = 0; m < 60; m += CFG.slotMinutes) {
-        if (h === CFG.lastSlotHour && m > 0) break;
-        slotTimes.push((h < 10 ? '0' : '') + h + ':' + (m || '00'));
-      }
-    }
-
-    var today = new Date();
-    today.setHours(0, 0, 0, 0);
-    var lastDay = new Date(today);
-    lastDay.setDate(lastDay.getDate() + CFG.daysAhead);
-
-    var lead = null;
-    var selectedDay = null;
-    var selectedTime = null;
-    var busy = [];
-    var busyLoaded = false;
-    var busyLoading = false;
-    var busyFailed = false;
-    var confirmed = false;
-    var tzTimer = 0;
-
-    function pad(n) { return n < 10 ? '0' + n : '' + n; }
-    function say(text) { statusEl.textContent = text; }
-    function newEventId() {
-      return window.crypto && window.crypto.randomUUID ? window.crypto.randomUUID() : 'evt-' + Date.now() + '-' + Math.random().toString(16).slice(2);
-    }
-    function formatPhone(raw) {
-      var d = raw.replace(/\D/g, '');
-      if (d.length > 10 && d.charAt(0) === '1') d = d.substring(1);
-      d = d.substring(0, 10);
-      if (d.length === 0) return '';
-      if (d.length <= 3) return '(' + d;
-      if (d.length <= 6) return '(' + d.substring(0, 3) + ') ' + d.substring(3);
-      return '(' + d.substring(0, 3) + ') ' + d.substring(3, 6) + '-' + d.substring(6);
-    }
-    function twelveHour(time) {
-      var parts = time.split(':');
-      var hour = parseInt(parts[0], 10);
-      var suffix = hour >= 12 ? 'PM' : 'AM';
-      if (hour === 0) hour = 12; else if (hour > 12) hour -= 12;
-      return pad(hour) + ':' + parts[1] + ' ' + suffix;
-    }
-    function slotInstant(day, time) {
-      var parts = time.split(':');
-      var asUtc = new Date(Date.UTC(day.getFullYear(), day.getMonth(), day.getDate(), parseInt(parts[0], 10), parseInt(parts[1], 10), 0));
-      var inCalendarZone = asUtc.toLocaleString('en-US', { timeZone: CFG.calendarTimeZone });
-      var inUtc = asUtc.toLocaleString('en-US', { timeZone: 'UTC' });
-      var offset = new Date(inUtc).getTime() - new Date(inCalendarZone).getTime();
-      return new Date(asUtc.getTime() + offset);
-    }
-    function dateKey(day) { return day.getFullYear() + '-' + pad(day.getMonth() + 1) + '-' + pad(day.getDate()); }
-    function longDay(day) { return day.toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }); }
-    function clock(instant, zone) { return instant.toLocaleString('en-US', { timeZone: zone, hour: 'numeric', minute: '2-digit', hour12: true }); }
-
-    var visitorZone = CFG.calendarTimeZone;
-    try { visitorZone = Intl.DateTimeFormat().resolvedOptions().timeZone || CFG.calendarTimeZone; } catch (e) {}
-    var zones = CFG.timeZones.slice();
-    if (!zones.some(function (z) { return z.value === visitorZone; })) zones.push({ value: visitorZone, label: visitorZone.replace(/_/g, ' ') });
-    function zoneOptionText(zone) { return zone.label + ' · ' + clock(new Date(), zone.value); }
-    zones.forEach(function (zone) {
-      var opt = document.createElement('option');
-      opt.value = zone.value;
-      opt.textContent = zoneOptionText(zone);
-      if (zone.value === visitorZone) opt.selected = true;
-      tzSelect.appendChild(opt);
+  rows.concat(parts).forEach(function (el) {
+    ['pointerenter', 'focus', 'click'].forEach(function (name) {
+      el.addEventListener(name, function () { light(el.dataset.step); });
     });
-    function refreshZoneClocks() {
-      zones.forEach(function (zone, i) { tzSelect.options[i].textContent = zoneOptionText(zone); });
-    }
-    function zoneShort(instant, zone) {
-      var known = CFG.timeZones.filter(function (z) { return z.value === zone; })[0];
-      var match = known && known.label.match(/\(([^)/]+)\)/);
-      if (match) return match[1];
-      try {
-        var part = new Intl.DateTimeFormat('en-US', { timeZone: zone, timeZoneName: 'short' }).formatToParts(instant).filter(function (p) { return p.type === 'timeZoneName'; })[0];
-        return part ? part.value : '';
-      } catch (e) { return ''; }
-    }
-
-    function tooSoon(day, time) { return slotInstant(day, time).getTime() <= Date.now() + CFG.leadTimeMs; }
-    function isBusy(day, time) {
-      var start = slotInstant(day, time);
-      var end = new Date(start.getTime() + CFG.slotMinutes * 60 * 1000);
-      return busy.some(function (b) { return start < b.end && end > b.start; });
-    }
-    function isHeldBack(day, time) {
-      var n = day.getFullYear() * 10000 + (day.getMonth() + 1) * 100 + day.getDate();
-      var parts = time.split(':');
-      n = n * 31 + parseInt(parts[0], 10) * 2 + Math.floor(parseInt(parts[1], 10) / 30);
-      return n % 10 === 0;
-    }
-    function openTimes(day) {
-      return slotTimes.filter(function (time) { return !(tooSoon(day, time) || isBusy(day, time) || isHeldBack(day, time)); });
-    }
-
-    function applyBusy(data) {
-      busy = data.busy.map(function (b) { return { start: new Date(b.start), end: new Date(b.end) }; })
-        .filter(function (b) { return b.end.getTime() - b.start.getTime() < 24 * 60 * 60 * 1000; });
-      busyLoaded = true;
-      var changed = false;
-      if (selectedDay && selectedTime && !(openTimes(selectedDay).indexOf(selectedTime) !== -1)) { selectedTime = null; changed = true; }
-      if (selectedDay && !openTimes(selectedDay).length) { selectedDay = null; selectedTime = null; changed = true; }
-      return changed;
-    }
-    function repaint(selectionChanged) {
-      renderDays();
-      if (selectedDay && busyLoaded) renderTimes(); else renderTimesNote();
-      if (selectionChanged) renderConfirm();
-    }
-    function getBusy(url, timeoutMs) {
-      var ctl = new AbortController();
-      var timer = setTimeout(function () { ctl.abort(); }, timeoutMs);
-      return fetch(url, { redirect: 'follow', signal: ctl.signal }).then(function (res) {
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        var age = +res.headers.get('x-busy-age') || 0;
-        return res.json().then(function (data) { return { data: data, age: age }; });
-      }).then(function (out) {
-        if (!out.data || !Array.isArray(out.data.busy)) throw new Error('bad availability');
-        return out;
-      }).finally(function () { clearTimeout(timer); });
-    }
-    function refreshStaleBusy(attempt) {
-      setTimeout(function () {
-        getBusy(CFG.busyUrl, CFG.busyRefreshTimeoutMs).then(function (out) {
-          if (out.age > CFG.busyStaleAfterSeconds) {
-            if (attempt < CFG.busyRefreshTries) refreshStaleBusy(attempt + 1);
-            return;
-          }
-          if (!confirmed) repaint(applyBusy(out.data));
-        }).catch(function () {});
-      }, CFG.busyRefreshDelayMs);
-    }
-    function sampleBusy() {
-      var blocks = [['00:00', '10:00'], ['12:00', '13:00'], ['14:30', '15:30'], ['17:00', '23:30']];
-      var out = [];
-      for (var i = 0; i <= CFG.daysAhead; i++) {
-        var day = new Date(today);
-        day.setDate(day.getDate() + i);
-        blocks.forEach(function (b, n) {
-          if (n === 1 && i % 2) return;
-          out.push({ start: slotInstant(day, b[0]).toISOString(), end: slotInstant(day, b[1]).toISOString() });
-        });
-        out.push({ start: slotInstant(day, '23:30').toISOString(), end: new Date(slotInstant(day, '23:30').getTime() + 30 * 60 * 1000).toISOString() });
-      }
-      return { busy: out };
-    }
-    function loadBusy() {
-      if (busyLoading) return;
-      busyLoading = true;
-      busyLoaded = false;
-      busyFailed = false;
-      if (!LIVE) {
-        applyBusy(sampleBusy());
-        repaint(false);
-        return;
-      }
-      var fallback = function () { return getBusy(CFG.busyFallbackAppsScriptUrl, CFG.busyFallbackTimeoutMs); };
-      getBusy(CFG.busyUrl, CFG.busyTimeoutMs).catch(fallback).catch(fallback).then(function (out) {
-        applyBusy(out.data);
-        if (out.age > CFG.busyStaleAfterSeconds) refreshStaleBusy(1);
-      }).catch(function () {
-        busyFailed = true;
-        busyLoading = false;
-      }).finally(function () { repaint(false); });
-    }
-
-    function renderDays() {
-      var hadFocus = daysEl.contains(document.activeElement) ? document.activeElement.dataset.date : null;
-      daysEl.textContent = '';
-      for (var cursor = new Date(today); cursor <= lastDay; cursor.setDate(cursor.getDate() + 1)) {
-        var day = new Date(cursor);
-        var count = busyLoaded ? openTimes(day).length : -1;
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'p-book-day';
-        var top = document.createElement('span');
-        top.textContent = day.getTime() === today.getTime() ? 'Today' : DAYS[day.getDay()].slice(0, 3);
-        var num = document.createElement('b');
-        num.textContent = day.getDate();
-        var mon = document.createElement('small');
-        mon.textContent = MONTHS[day.getMonth()].slice(0, 3);
-        btn.appendChild(top);
-        btn.appendChild(num);
-        btn.appendChild(mon);
-        if (count <= 0) {
-          btn.disabled = true;
-          btn.setAttribute('aria-label', longDay(day) + (count < 0 ? ', loading times' : ', no times available'));
-        } else {
-          btn.dataset.date = dateKey(day);
-          btn.setAttribute('aria-label', longDay(day) + ', ' + count + ' times available');
-        }
-        var on = !!selectedDay && day.getTime() === selectedDay.getTime();
-        btn.classList.toggle('is-on', on);
-        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-        daysEl.appendChild(btn);
-      }
-      if (hadFocus) {
-        var again = daysEl.querySelector('[data-date="' + hadFocus + '"]');
-        if (again) again.focus({ preventScroll: true });
-      }
-      if (!selectedDay) renderTimesNote();
-    }
-    function note(text, cls) {
-      var p = document.createElement('p');
-      p.className = 'p-book-note' + (cls ? ' ' + cls : '');
-      p.textContent = text;
-      timesEl.textContent = '';
-      timesEl.appendChild(p);
-      return p;
-    }
-    function renderTimesNote() {
-      if (busyLoaded) { note('Choose a day above to see open times.'); return; }
-      if (busyFailed) {
-        var p = note('Couldn’t load Vincent’s calendar. ', 'is-fail');
-        p.setAttribute('role', 'alert');
-        var retry = document.createElement('button');
-        retry.type = 'button';
-        retry.className = 'p-book-retry';
-        retry.setAttribute('data-book-retry', '');
-        retry.textContent = 'Try again';
-        p.appendChild(retry);
-        return;
-      }
-      note('Checking Vincent’s calendar…', 'is-loading');
-    }
-    function renderTimes() {
-      if (!busyLoaded) { renderTimesNote(); return; }
-      var times = openTimes(selectedDay);
-      if (!times.length) { note('No available times on this day. Please pick another date.'); return; }
-      var label = longDay(selectedDay);
-      var group = document.createElement('div');
-      group.className = 'p-book-slots';
-      group.setAttribute('role', 'group');
-      group.setAttribute('aria-label', 'Open times on ' + label);
-      times.forEach(function (time) {
-        var btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'p-book-slot';
-        var text = clock(slotInstant(selectedDay, time), tzSelect.value);
-        btn.textContent = text;
-        btn.dataset.time = time;
-        btn.setAttribute('aria-label', text + ' on ' + label);
-        var on = selectedTime === time;
-        btn.classList.toggle('is-on', on);
-        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-        group.appendChild(btn);
-      });
-      timesEl.textContent = '';
-      timesEl.appendChild(group);
-    }
-    function renderConfirm() {
-      var ready = !!(selectedDay && selectedTime);
-      confirmBtn.disabled = !ready;
-      var summary = '';
-      if (ready) {
-        var instant = slotInstant(selectedDay, selectedTime);
-        var at = clock(instant, tzSelect.value);
-        summary = DAYS[selectedDay.getDay()] + ', ' + MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getDate() + ' at ' + at + ' ' + zoneShort(instant, tzSelect.value);
-        confirmBtn.setAttribute('aria-label', 'Confirm my call, ' + DAYS[selectedDay.getDay()] + ' ' + MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getDate() + ' at ' + at);
-      } else {
-        confirmBtn.removeAttribute('aria-label');
-        if (selectedDay) summary = DAYS[selectedDay.getDay()] + ', ' + MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getDate() + ': pick a time';
-      }
-      confirmLabel.textContent = ready ? 'Confirm my call' : 'Pick a time first';
-      summaryEl.textContent = summary;
-    }
-
-    function setStep(n) {
-      Array.prototype.forEach.call(root.querySelectorAll('[data-book-step]'), function (el) {
-        var step = +el.getAttribute('data-book-step');
-        el.classList.toggle('is-on', step <= n);
-        el.classList.toggle('is-done', step < n);
-        if (step === n) el.setAttribute('aria-current', 'step'); else el.removeAttribute('aria-current');
-      });
-      form.hidden = n !== 1;
-      pick.hidden = n !== 2;
-      done.hidden = n !== 3;
-    }
-
-    function fieldError(input) {
-      var value = input.value.trim();
-      if (input.required && !value) return 'Required';
-      if (input.type === 'email' && value && !EMAIL.test(value)) return 'Check the email';
-      if (input.type === 'tel' && value && value.replace(/\D/g, '').length < 10) return 'Enter a 10-digit number';
-      return '';
-    }
-    function showError(input, message) {
-      var wrap = input.closest('.p-book-f');
-      wrap.classList.toggle('is-error', !!message);
-      wrap.querySelector('.p-book-err').textContent = message;
-      input.setAttribute('aria-invalid', message ? 'true' : 'false');
-    }
-    function consentText(box) {
-      if (!box) return '';
-      var label = box.closest('label') || root.querySelector('label[for="' + box.id + '"]');
-      return label ? label.textContent.replace(/\s+/g, ' ').trim() : '';
-    }
-    function postJson(url, payload, onEnd) {
-      if (!LIVE || !url) { if (onEnd) setTimeout(onEnd, LIVE ? 0 : 600); return; }
-      try {
-        var xhr = new XMLHttpRequest();
-        xhr.open('POST', url, true);
-        xhr.setRequestHeader('Content-Type', 'application/json');
-        if (onEnd) xhr.onloadend = onEnd;
-        xhr.send(JSON.stringify(payload));
-      } catch (e) { if (onEnd) onEnd(); }
-    }
-    function pixel(name, eventId) {
-      if (LIVE && typeof window.fbq === 'function') window.fbq('track', name, { content_name: CFG.pixelContentName }, { eventID: eventId });
-    }
-
-    phone.addEventListener('input', function () {
-      var caret = phone.selectionStart;
-      var before = phone.value;
-      phone.value = formatPhone(before);
-      var shift = phone.value.length - before.length;
-      try { phone.setSelectionRange(caret + shift, caret + shift); } catch (e) {}
-    });
-    inputs.forEach(function (input) {
-      input.addEventListener('input', function () {
-        if (input.closest('.p-book-f').classList.contains('is-error')) showError(input, fieldError(input));
-      });
-      input.addEventListener('blur', function () {
-        if (input.value.trim()) showError(input, fieldError(input));
-      });
-    });
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      if (form.hidden || confirmed) return;
-      var bad = [];
-      inputs.forEach(function (input) {
-        var message = fieldError(input);
-        showError(input, message);
-        if (message) bad.push(input);
-      });
-      if (bad.length) {
-        bad[0].focus();
-        say('');
-        say('Please fix the highlighted fields.');
-        return;
-      }
-      var lname = form.querySelector('#book-lname');
-      lead = {
-        first_name: form.querySelector('#book-fname').value.trim(),
-        last_name: lname ? lname.value.trim() : '',
-        company_name: form.querySelector('#book-company').value.trim(),
-        email: form.querySelector('#book-email').value.trim(),
-        phone: '+1' + phone.value.replace(/\D/g, ''),
-        submitted_at: new Date().toISOString(),
-        event_id: newEventId()
-      };
-      var transactional = form.querySelector('[name="consent_transactional"]');
-      var marketing = form.querySelector('[name="consent_marketing"]');
-      lead.consent_transactional = !!(transactional && transactional.checked);
-      lead.consent_marketing = !!(marketing && marketing.checked);
-      lead.consent_text_transactional = consentText(transactional);
-      lead.consent_text_marketing = consentText(marketing);
-      lead.consent_captured_at = lead.submitted_at;
-      lead.consent_page = window.location.href;
-      postJson(CFG.leadWebhookUrl, lead);
-      pixel('Lead', lead.event_id);
-      loadBusy();
-      whoEl.textContent = [lead.first_name + (lead.last_name ? ' ' + lead.last_name : ''), lead.company_name].filter(Boolean).join(' · ');
-      fnameEl.textContent = lead.first_name;
-      selectedDay = null;
-      selectedTime = null;
-      timesLabel.textContent = 'Choose a day to see open times';
-      setStep(2);
-      renderDays();
-      renderConfirm();
-      refreshZoneClocks();
-      clearInterval(tzTimer);
-      tzTimer = setInterval(refreshZoneClocks, 60000);
-      say('Details saved. Pick a day and time.');
-      (daysEl.querySelector('.p-book-day:not(:disabled)') || q('[data-book-pick-title]')).focus({ preventScroll: true });
-      var top = root.getBoundingClientRect().top;
-      if (top < 90 || top > window.innerHeight * 0.5) window.scrollTo({ top: window.scrollY + top - 96 });
-    });
-
-    q('[data-book-edit]').addEventListener('click', function () {
-      if (confirmed) return;
-      selectedDay = null;
-      selectedTime = null;
-      clearInterval(tzTimer);
-      setStep(1);
-      renderDays();
-      renderConfirm();
-      form.querySelector('#book-fname').focus({ preventScroll: true });
-      say('Step 1: edit your details.');
-    });
-
-    tzSelect.addEventListener('change', function () {
-      if (selectedDay) renderTimes();
-      renderConfirm();
-    });
-
-    daysEl.addEventListener('click', function (e) {
-      if (!lead || confirmed) return;
-      var btn = e.target.closest('.p-book-day[data-date]');
-      if (!btn) return;
-      var parts = btn.dataset.date.split('-');
-      selectedDay = new Date(+parts[0], +parts[1] - 1, +parts[2]);
-      selectedTime = null;
-      renderDays();
-      timesLabel.textContent = DAYS[selectedDay.getDay()] + ', ' + MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getDate();
-      renderTimes();
-      renderConfirm();
-      timesEl.scrollTop = 0;
-      say(MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getDate() + ', ' + selectedDay.getFullYear() + ' selected. Now pick a time.');
-    });
-
-    timesEl.addEventListener('click', function (e) {
-      if (confirmed) return;
-      if (e.target.closest('[data-book-retry]')) {
-        loadBusy();
-        renderTimesNote();
-        return;
-      }
-      var btn = e.target.closest('.p-book-slot');
-      if (!btn) return;
-      selectedTime = btn.dataset.time;
-      Array.prototype.forEach.call(timesEl.querySelectorAll('.p-book-slot'), function (other) {
-        var on = other === btn;
-        other.classList.toggle('is-on', on);
-        other.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      renderConfirm();
-      say(btn.textContent + ' selected. Confirm your call below.');
-    });
-
-    confirmBtn.addEventListener('click', function () {
-      if (confirmed || !selectedDay || !selectedTime || !lead) return;
-      confirmed = true;
-      var date = dateKey(selectedDay);
-      var booking = {
-        first_name: lead.first_name,
-        last_name: lead.last_name,
-        company_name: lead.company_name,
-        email: lead.email,
-        phone: lead.phone,
-        date: date,
-        time: selectedTime,
-        appointment_time: pad(selectedDay.getMonth() + 1) + '-' + pad(selectedDay.getDate()) + '-' + selectedDay.getFullYear() + ' ' + twelveHour(selectedTime),
-        selected_slot: date + 'T' + selectedTime + ':00',
-        timezone: CFG.calendarTimeZone,
-        visitor_timezone: tzSelect.value,
-        booked_at: new Date().toISOString(),
-        event_id: newEventId()
-      };
-      confirmBtn.disabled = true;
-      confirmBtn.setAttribute('aria-busy', 'true');
-      confirmBtn.classList.add('is-busy');
-      confirmLabel.textContent = 'Booking your call…';
-      pick.classList.add('is-sending');
-      Array.prototype.forEach.call(pick.querySelectorAll('button, select'), function (el) { el.disabled = true; });
-      say('Booking your call.');
-      var target = CFG.confirmationPath + '?date=' + encodeURIComponent(date) + '&time=' + encodeURIComponent(selectedTime) + '&fname=' + encodeURIComponent(lead.first_name) + '&lname=' + encodeURIComponent(lead.last_name) + '&tz=' + encodeURIComponent(tzSelect.value);
-      var left = false;
-      function finish() {
-        if (left) return;
-        left = true;
-        if (LIVE) { window.location.href = target; return; }
-        var instant = slotInstant(selectedDay, selectedTime);
-        q('[data-book-done-when]').textContent = DAYS[selectedDay.getDay()] + ', ' + MONTHS[selectedDay.getMonth()] + ' ' + selectedDay.getDate() + ' at ' + clock(instant, tzSelect.value) + ' ' + zoneShort(instant, tzSelect.value);
-        q('[data-book-done-name]').textContent = lead.first_name;
-        clearInterval(tzTimer);
-        setStep(3);
-        done.focus({ preventScroll: true });
-        say('Preview only. Nothing was sent.');
-      }
-      postJson(CFG.scheduleWebhookUrl, booking, finish);
-      pixel('Schedule', booking.event_id);
-      if (LIVE) setTimeout(finish, CFG.redirectCapMs);
-    });
-
-    q('[data-book-again]').addEventListener('click', function () {
-      confirmed = false;
-      lead = null;
-      selectedDay = null;
-      selectedTime = null;
-      pick.classList.remove('is-sending');
-      Array.prototype.forEach.call(pick.querySelectorAll('button, select'), function (el) { el.disabled = false; });
-      confirmBtn.removeAttribute('aria-busy');
-      confirmBtn.classList.remove('is-busy');
-      setStep(1);
-      renderDays();
-      renderConfirm();
-      form.querySelector('#book-fname').focus({ preventScroll: true });
-    });
-
-    var params = new URLSearchParams(window.location.search);
-    var prefill = {
-      'book-fname': ['first_name', 'fname', 'firstName', 'full_name', 'name'],
-      'book-lname': ['last_name', 'lname', 'lastName'],
-      'book-email': ['email'],
-      'book-phone': ['phone', 'phone_number', 'phoneNumber'],
-      'book-company': ['company_name', 'company', 'companyName', 'gym_name', 'gymName']
-    };
-    Object.keys(prefill).forEach(function (id) {
-      var input = root.querySelector('#' + id);
-      var key = prefill[id].filter(function (k) { return params.get(k); })[0];
-      if (input && key) {
-        input.value = params.get(key);
-        input.dispatchEvent(new Event('input', { bubbles: true }));
-      }
-    });
-
-    root.classList.toggle('is-preview', !LIVE);
-    q('[data-book-demo]').hidden = LIVE;
-    root.hidden = false;
-    setStep(1);
-    renderDays();
-    renderConfirm();
-
-    if ('IntersectionObserver' in window) {
-      var near = new IntersectionObserver(function (entries) {
-        if (entries.some(function (en) { return en.isIntersecting; })) { near.disconnect(); loadBusy(); }
-      }, { rootMargin: '100% 0px' });
-      near.observe(root);
-    }
-    form.addEventListener('focusin', loadBusy, { once: true });
-  }
-
-  initAgenda();
-  initBooking();
+  });
 })();
 </script>
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b160eaecd02f49b70dc63d8" defer></script>
