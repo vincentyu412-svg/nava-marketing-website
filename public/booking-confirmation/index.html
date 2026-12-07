@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>You're Booked: Your 15-Minute Call With Vincent | GymPropel</title>
-<meta name="description" content="Your free 15-minute call with Vincent over Google Meet is booked. Here is what happens on the call and how the VIP 15-Day Test Drive starts after it.">
+<title>You're Booked: Watch This Before Your Call | GymPropel</title>
+<meta name="description" content="Your free 15-minute call with Vincent is booked. Watch the 4-minute video first, then see what happens on the call and how the VIP 15-Day Test Drive starts.">
 <link rel="canonical" href="https://gympropel.com/booking-confirmation/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="You're Booked: Your 15-Minute Call With Vincent | GymPropel">
-<meta property="og:description" content="Your free 15-minute call with Vincent over Google Meet is booked. Here is what happens on the call and how the VIP 15-Day Test Drive starts after it.">
+<meta property="og:title" content="You're Booked: Watch This Before Your Call | GymPropel">
+<meta property="og:description" content="Your free 15-minute call with Vincent is booked. Watch the 4-minute video first, then see what happens on the call and how the VIP 15-Day Test Drive starts.">
 <meta property="og:url" content="https://gympropel.com/booking-confirmation/">
 <meta name="robots" content="noindex,follow">
 <meta property="og:site_name" content="GymPropel">
@@ -159,18 +159,57 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
   .nav .buy .long{display:none}
 }
 </style>
-<style>.p-booking-confirmation-when{display:inline-block;margin-top:clamp(18px,2.6vh,28px);padding:12px 20px;border-radius:16px;background:linear-gradient(100deg,#ff5d78,#ff9a62);font-size:clamp(18px,1.7vw,23px);line-height:1.2;letter-spacing:-.02em;font-weight:700;color:#1a0508}
-.p-booking-confirmation-when[hidden]{display:none}
-.p-booking-confirmation-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:clamp(28px,4.4vh,44px) 0 0;padding:0;list-style:none}
-.p-booking-confirmation-steps li{padding:22px 22px 24px;border-radius:22px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(165deg,#22121a,#0e0a0e)}
+<style>.p-booking-confirmation-split{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:clamp(28px,5vw,88px)}
+body.pg .p-booking-confirmation-hero h1{font-size:clamp(40px,5.9vw,96px)}
+.p-booking-confirmation-slot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:clamp(16px,2.6vh,28px)}
+.p-booking-confirmation-when{margin:0;padding:12px 20px;border-radius:16px;background:linear-gradient(100deg,#ff5d78,#ff9a62);font-size:clamp(17px,1.6vw,22px);line-height:1.2;letter-spacing:-.02em;font-weight:700;color:#1a0508}
+.p-booking-confirmation-cal{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 18px 0 15px;border-radius:999px;border:1px solid rgba(255,255,255,.26);font-size:15.5px;font-weight:600;letter-spacing:-.01em;color:#f5f5f7;transition:transform .25s var(--ease),border-color .25s ease}
+.p-booking-confirmation-cal:hover{transform:scale(1.04);border-color:rgba(255,138,92,.85)}
+.p-booking-confirmation-cal svg{width:19px;height:19px;fill:none;stroke:#ff9a62;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.p-booking-confirmation-hero .p-booking-confirmation-copy .lead{max-width:20em}
+
+.p-booking-confirmation-player{position:relative;height:min(72vh,640px);aspect-ratio:9/16;border:1.5px solid transparent;border-radius:34px;background:linear-gradient(#faf5ef,#faf5ef) padding-box,linear-gradient(140deg,#ff5d78,#ffb07a 30%,rgba(255,255,255,.14) 60%,#e94661) border-box;box-shadow:0 40px 80px -34px #000,0 34px 90px -40px rgba(233,70,97,.7);overflow:hidden}
+.p-booking-confirmation-video{display:block;width:100%;height:100%;object-fit:cover;background:#faf5ef;border-radius:32px}
+.p-booking-confirmation-play{position:absolute;inset:0;display:block;width:100%;margin:0;padding:0;border:0;border-radius:32px;background:none;color:#1a0508;cursor:pointer;transition:opacity .3s ease}
+.p-booking-confirmation-play:focus-visible{outline:3px solid #16101a;outline-offset:-7px}
+.p-booking-confirmation-play i{position:absolute;left:50%;top:46.5%;display:grid;place-items:center;width:27%;aspect-ratio:1;border-radius:50%;background:linear-gradient(120deg,#ff5d78,#ff9a62 70%,#ffd9b0);box-shadow:0 18px 36px -14px rgba(180,30,60,.75),0 0 0 9px rgba(255,93,120,.16);transform:translate(-50%,-50%);transition:transform .3s var(--ease)}
+.p-booking-confirmation-play i::before{content:"";width:0;height:0;margin-left:9%;border-style:solid;border-width:13px 0 13px 21px;border-color:transparent transparent transparent #1a0508}
+.p-booking-confirmation-play:hover i{transform:translate(-50%,-50%) scale(1.07)}
+.p-booking-confirmation-play span{position:absolute;left:50%;top:5%;padding:7px 12px;border-radius:999px;background:#16101a;font-size:12.5px;line-height:1;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;white-space:nowrap;transform:translateX(-50%)}
+.p-booking-confirmation-play.p-booking-confirmation-gone{opacity:0;pointer-events:none}
+
+.p-booking-confirmation-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(28px,5vw,88px)}
+.p-booking-confirmation-ease{margin:clamp(16px,2.4vh,24px) 0 0;font-size:clamp(17px,1.5vw,21px);line-height:1.4;font-weight:600;letter-spacing:-.01em;color:#16101a}
+.p-booking-confirmation-know{margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(0,0,0,.14)}
+.p-booking-confirmation-know li{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:0 20px;padding:20px 0;border-top:1px solid rgba(0,0,0,.14)}
+.p-booking-confirmation-know li:first-child{border-top-color:rgba(0,0,0,.82)}
+.p-booking-confirmation-know svg{width:36px;height:36px;fill:none;stroke:#d42a4a;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.p-booking-confirmation-know span{font-size:clamp(19px,1.75vw,24px);line-height:1.2;font-weight:700;letter-spacing:-.032em;color:#16101a;text-wrap:balance}
+
+.p-booking-confirmation-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:clamp(26px,4vh,40px) 0 0;padding:0;list-style:none}
+.p-booking-confirmation-steps li{padding:20px 22px 22px;border-radius:22px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(165deg,#22121a,#0e0a0e)}
 .p-booking-confirmation-steps small{display:block;font-size:12.5px;line-height:1;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#ff8a9c}
 .p-booking-confirmation-steps b{display:block;margin-top:12px;font-size:clamp(22px,2vw,28px);line-height:1.08;letter-spacing:-.04em;color:#f5f5f7}
 .p-booking-confirmation-steps span{display:block;margin-top:8px;font-size:16.5px;line-height:1.45;color:#b6aeb5}
-@media (max-width:820px){
+.p-booking-confirmation-quiet{display:flex;flex-wrap:wrap;gap:0 28px;margin:0}
+
+@media (max-width:860px){
+  .p-booking-confirmation-split{grid-template-columns:1fr;gap:22px}
+  body.pg .p-booking-confirmation-hero h1{font-size:clamp(38px,11vw,56px)}
+  .p-booking-confirmation-slot{margin-top:14px;gap:8px}
+  .p-booking-confirmation-when{padding:10px 14px;border-radius:14px;font-size:16.5px}
+  .p-booking-confirmation-cal{min-height:42px;font-size:15px}
+  .p-booking-confirmation-hero .p-booking-confirmation-copy .lead{margin-top:14px;font-size:17.5px}
+  .p-booking-confirmation-player{justify-self:center;width:100%;height:auto;max-width:calc(86vh*9/16)}
+  .p-booking-confirmation-pair{grid-template-columns:1fr;gap:24px}
+  .p-booking-confirmation-know li{padding:16px 0;gap:0 16px}
   .p-booking-confirmation-steps{grid-template-columns:1fr}
 }
+@media (prefers-reduced-motion:reduce){
+  .p-booking-confirmation-play,.p-booking-confirmation-play i,.p-booking-confirmation-cal{transition:none}
+}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gympropel.com/#org","name":"GymPropel","alternateName":"Gym Propel","url":"https://gympropel.com/","email":"vincent@gympropel.com","logo":{"@type":"ImageObject","url":"https://gympropel.com/assets/apple-touch-icon.png","width":180,"height":180},"image":"https://gympropel.com/assets/og.jpg","description":"Gym marketing agency for independently owned gyms and studios across the USA and Canada: CrossFit, HIIT, bootcamp and strength gyms, plus Pilates and yoga studios.","knowsAbout":["Gym marketing","Gym lead generation","Facebook advertising for gyms","Lead follow-up","Gym websites"],"founder":{"@type":"Person","name":"Vincent"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"}]},{"@type":"WebSite","@id":"https://gympropel.com/#site","url":"https://gympropel.com/","name":"GymPropel","inLanguage":"en","publisher":{"@id":"https://gympropel.com/#org"}},{"@type":"WebPage","@id":"https://gympropel.com/booking-confirmation/","url":"https://gympropel.com/booking-confirmation/","name":"You're Booked: Your 15-Minute Call With Vincent | GymPropel","description":"Your free 15-minute call with Vincent over Google Meet is booked. Here is what happens on the call and how the VIP 15-Day Test Drive starts after it.","isPartOf":{"@id":"https://gympropel.com/#site"},"about":{"@id":"https://gympropel.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gympropel.com/"},{"@type":"ListItem","position":2,"name":"Apply","item":"https://gympropel.com/book/"},{"@type":"ListItem","position":3,"name":"Booked","item":"https://gympropel.com/booking-confirmation/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gympropel.com/#org","name":"GymPropel","alternateName":"Gym Propel","url":"https://gympropel.com/","email":"vincent@gympropel.com","logo":{"@type":"ImageObject","url":"https://gympropel.com/assets/apple-touch-icon.png","width":180,"height":180},"image":"https://gympropel.com/assets/og.jpg","description":"Gym marketing agency for independently owned gyms and studios across the USA and Canada: CrossFit, HIIT, bootcamp and strength gyms, plus Pilates and yoga studios.","knowsAbout":["Gym marketing","Gym lead generation","Facebook advertising for gyms","Lead follow-up","Gym websites"],"founder":{"@type":"Person","name":"Vincent"},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"}]},{"@type":"WebSite","@id":"https://gympropel.com/#site","url":"https://gympropel.com/","name":"GymPropel","inLanguage":"en","publisher":{"@id":"https://gympropel.com/#org"}},{"@type":"WebPage","@id":"https://gympropel.com/booking-confirmation/","url":"https://gympropel.com/booking-confirmation/","name":"You're Booked: Watch This Before Your Call | GymPropel","description":"Your free 15-minute call with Vincent is booked. Watch the 4-minute video first, then see what happens on the call and how the VIP 15-Day Test Drive starts.","isPartOf":{"@id":"https://gympropel.com/#site"},"about":{"@id":"https://gympropel.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gympropel.com/"},{"@type":"ListItem","position":2,"name":"Apply","item":"https://gympropel.com/book/"},{"@type":"ListItem","position":3,"name":"Booked","item":"https://gympropel.com/booking-confirmation/"}]}]}</script>
 </head>
 <body class="pg" data-page="booking-confirmation">
 <a class="skip" href="#main">Skip to content</a>
@@ -190,34 +229,49 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
 <main id="main">
 <nav class="pg-crumbs" aria-label="Breadcrumb"><div class="in"><a href="/">Home</a><i aria-hidden="true">/</i><a href="/book/">Apply</a><i aria-hidden="true">/</i><span aria-current="page">Booked</span></div></nav>
 <section class="pg-hero p-booking-confirmation-hero">
-  <div class="in">
-    <span class="pg-eyebrow">Call booked</span>
-    <h1>You're booked. <span class="grad">Talk soon.</span></h1>
-    <p class="p-booking-confirmation-when" data-bc-when hidden></p>
-    <p class="lead"><span data-bc-thanks></span>Your free 15-minute call with Vincent is on the calendar. It happens over Google Meet.</p>
-    <div class="links"><a class="pill pill--hot" href="/case-studies/">See client results</a><a class="pill pill--line" href="/offer/">How the Test Drive works</a></div>
-    <p class="pg-scarce"><i></i>Limited spots. One gym per market.</p>
+  <div class="in p-booking-confirmation-split">
+    <div class="p-booking-confirmation-copy">
+      <span class="pg-eyebrow">Call booked</span>
+      <h1>You're booked. <span class="grad">Watch this first.</span></h1>
+      <div class="p-booking-confirmation-slot" data-bc-slot hidden>
+        <p class="p-booking-confirmation-when" data-bc-when hidden></p>
+        <a class="p-booking-confirmation-cal" data-bc-cal target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3.5"/><path d="M3.5 10h17M8 3v4M16 3v4M12 12.5v5M9.5 15h5"/></svg>Add to calendar</a>
+      </div>
+      <p class="lead"><span data-bc-thanks></span>The video takes about 4 minutes and covers what the call is about.</p>
+    </div>
+    <div class="p-booking-confirmation-player" data-bc-player>
+      <video class="p-booking-confirmation-video" data-bc-video controls playsinline preload="none" poster="/assets/vsl-poster.jpg" width="720" height="1280" aria-label="How GymPropel adds members to a gym, a 4-minute video to watch before your call" src="https://images.gympropel.com/agency/vsl/gympropel-vsl.mp4"></video>
+      <button class="p-booking-confirmation-play" data-bc-play type="button" aria-label="Play the video (4 minutes)" hidden><i aria-hidden="true"></i><span aria-hidden="true">4 min · sound on</span></button>
+    </div>
+  </div>
+</section>
+<section class="light p-booking-confirmation-before">
+  <div class="in p-booking-confirmation-pair">
+    <div>
+      <h2>Before the call. <span class="grad">Have these in mind.</span></h2>
+      <p class="p-booking-confirmation-ease">Nothing to prepare and nothing to pay.</p>
+    </div>
+    <ul class="p-booking-confirmation-know">
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="12" cy="11" r="4.5"/><path d="M3.5 26c.6-5 4-8 8.5-8s7.9 3 8.5 8"/><circle cx="23" cy="12.5" r="3.2"/><path d="M23.5 19.2c3 .5 4.6 2.8 5 6.3"/></svg><span>Roughly how many members you have now.</span></li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h11l13 13-10 10L4 14z"/><circle cx="10" cy="11" r="1.8"/></svg><span>The offer you give new people today.</span></li>
+      <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6.5" width="24" height="21" rx="4.5"/><path d="M4 13h24M10.5 3.5v6M21.5 3.5v6M11 20.5l3.5 3.5 6.5-7"/></svg><span>The booking software you use. We plug into it.</span></li>
+    </ul>
   </div>
 </section>
 <section class="wine p-booking-confirmation-next">
   <div class="in">
-    <div class="pg-head"><h2>What happens next. <span class="grad">Three steps.</span></h2><p class="sub">Nothing to prepare and nothing to pay. Bring your questions.</p></div>
+    <div class="pg-head"><h2>What happens next. <span class="grad">Three steps.</span></h2><p class="sub">It starts with your free 15-minute call with Vincent on Google Meet.</p></div>
     <ol class="p-booking-confirmation-steps">
-      <li><small>Step 1</small><b>The call</b><span>15 minutes with Vincent on Google Meet. He asks about your gym and your offer.</span></li>
-      <li><small>Step 2</small><b>The market check</b><span>He checks your market is still open. We work with one gym per market. If we cannot help, he says so on the call.</span></li>
-      <li><small>Step 3</small><b>The VIP 15-Day Test Drive</b><span>If it is a fit, campaigns go live within days. Our fee is $0 for 15 days, counted from the day your ads go live. No card, no contract.</span></li>
+      <li><small>Step 1</small><b>The call</b><span>Vincent asks about your gym and your offer. Bring your questions.</span></li>
+      <li><small>Step 2</small><b>The market check</b><span>We work with one gym per market. If yours is taken or we cannot help, he says so on the call.</span></li>
+      <li><small>Step 3</small><b>The VIP 15-Day Test Drive</b><span>If it is a fit, campaigns go live within days. Our fee is $0 for 15 days. No card, no contract.</span></li>
     </ol>
-    <a class="pg-link" href="/process/">See how the whole process works</a>
+    <p class="p-booking-confirmation-quiet"><a class="pg-link" href="/case-studies/">See client results</a><a class="pg-link" href="/offer/">How the Test Drive works</a></p>
   </div>
 </section>
 
 
-<section class="pg-next">
-  <div class="in">
-    <h2>Keep exploring.</h2>
-    <div class="cards"><a class="card" href="/case-studies/"><b>Results</b><span>Five gym owners, on camera, with their numbers.</span></a><a class="card" href="/offer/"><b>The VIP 15-Day Test Drive</b><span>$0 fee for 15 days. See if you qualify.</span></a><a class="card" href="/process/"><b>How it works</b><span>From the first call to new members, in five phases.</span></a></div>
-  </div>
-</section>
+
 
 </main>
 <footer class="foot">
@@ -310,50 +364,116 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
 <script>(function () {
   var CALENDAR_ZONE = 'America/New_York';
   var NAME_LIMIT = 40;
-  var whenEl = document.querySelector('[data-bc-when]');
-  var thanksEl = document.querySelector('[data-bc-thanks]');
-  if (!whenEl || !thanksEl) return;
-  var params;
-  try { params = new URLSearchParams(window.location.search); } catch (e) { return; }
+  var SLOT_MINUTES = 30;
+  var MINUTE_MS = 60000;
+  var CALENDAR_URL = 'https://calendar.google.com/calendar/render';
+  var EVENT_TITLE = 'GymPropel call with Vincent';
+  var EVENT_DETAILS = 'A 15-minute call on Google Meet. Watch the short video first: https://gympropel.com/booking-confirmation/';
+  var GONE_CLASS = 'p-booking-confirmation-gone';
+
+  function setUpPlayer() {
+    var video = document.querySelector('[data-bc-video]');
+    var play = document.querySelector('[data-bc-play]');
+    if (!video || !play || typeof video.play !== 'function') return;
+    function retire() {
+      video.controls = true;
+      play.classList.add(GONE_CLASS);
+      play.tabIndex = -1;
+      play.setAttribute('aria-hidden', 'true');
+    }
+    video.controls = false;
+    play.hidden = false;
+    video.addEventListener('play', retire);
+    play.addEventListener('click', function () {
+      retire();
+      video.muted = false;
+      var started = video.play();
+      if (started && typeof started.catch === 'function') started.catch(function () {});
+      video.focus({ preventScroll: true });
+    });
+  }
 
   function clean(value) {
-    return String(value || '').replace(/[\u0000-\u001f\u007f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, NAME_LIMIT);
+    var name = String(value || '').replace(/\s+/g, ' ').trim();
+    return name.length <= NAME_LIMIT && /^[A-Za-zÀ-ɏ][A-Za-zÀ-ɏ .'\-]*$/.test(name) ? name : '';
   }
   function validZone(zone) {
     if (!/^[A-Za-z_]+(\/[A-Za-z0-9_+\-]+){0,2}$/.test(zone)) return false;
     try { new Intl.DateTimeFormat('en-US', { timeZone: zone }); return true; } catch (e) { return false; }
   }
+  function zoneOffsetMs(zone, instantMs) {
+    var parts = new Intl.DateTimeFormat('en-US', { timeZone: zone, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' }).formatToParts(new Date(instantMs));
+    var n = {};
+    parts.forEach(function (p) { n[p.type] = Number(p.value); });
+    return Date.UTC(n.year, n.month - 1, n.day, n.hour % 24, n.minute, n.second) - Math.floor(instantMs / 1000) * 1000;
+  }
   function slotInstant(y, mo, d, h, mi) {
-    var asUtc = new Date(Date.UTC(y, mo - 1, d, h, mi, 0));
-    var inCalendarZone = asUtc.toLocaleString('en-US', { timeZone: CALENDAR_ZONE });
-    var inUtc = asUtc.toLocaleString('en-US', { timeZone: 'UTC' });
-    return new Date(asUtc.getTime() + (new Date(inUtc).getTime() - new Date(inCalendarZone).getTime()));
+    var wall = Date.UTC(y, mo - 1, d, h, mi, 0);
+    var check = new Date(wall);
+    if (check.getUTCFullYear() !== y || check.getUTCMonth() !== mo - 1 || check.getUTCDate() !== d) return null;
+    var guess = wall - zoneOffsetMs(CALENDAR_ZONE, wall);
+    return new Date(wall - zoneOffsetMs(CALENDAR_ZONE, guess));
+  }
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function utcStamp(when) {
+    return when.getUTCFullYear() + two(when.getUTCMonth() + 1) + two(when.getUTCDate()) + 'T' + two(when.getUTCHours()) + two(when.getUTCMinutes()) + two(when.getUTCSeconds()) + 'Z';
+  }
+  function calendarHref(start) {
+    var end = new Date(start.getTime() + SLOT_MINUTES * MINUTE_MS);
+    var query = new URLSearchParams();
+    query.set('action', 'TEMPLATE');
+    query.set('text', EVENT_TITLE);
+    query.set('dates', utcStamp(start) + '/' + utcStamp(end));
+    query.set('details', EVENT_DETAILS);
+    return CALENDAR_URL + '?' + query.toString();
   }
 
-  var name = clean(params.get('fname')) || clean(params.get('lname'));
-  if (name) thanksEl.textContent = 'Thanks, ' + name + '. ';
+  function setUpSlot() {
+    var slotEl = document.querySelector('[data-bc-slot]');
+    var whenEl = document.querySelector('[data-bc-when]');
+    var calEl = document.querySelector('[data-bc-cal]');
+    var thanksEl = document.querySelector('[data-bc-thanks]');
+    if (!slotEl || !whenEl || !calEl || !thanksEl) return;
+    var params;
+    try { params = new URLSearchParams(window.location.search); } catch (e) { return; }
 
-  var date = /^(\d{4})-(\d{2})-(\d{2})$/.exec(params.get('date') || '');
-  if (!date) return;
-  var y = Number(date[1]);
-  var mo = Number(date[2]);
-  var d = Number(date[3]);
-  if (mo < 1 || mo > 12 || d < 1 || d > 31) return;
-  var time = /^(\d{1,2}):(\d{2})$/.exec(params.get('time') || '');
-  var zone = params.get('tz') || '';
-  var text = '';
-  try {
-    if (time && Number(time[1]) < 24 && Number(time[2]) < 60) {
-      var shown = validZone(zone) ? zone : CALENDAR_ZONE;
-      var instant = slotInstant(y, mo, d, Number(time[1]), Number(time[2]));
-      text = instant.toLocaleDateString('en-US', { timeZone: shown, weekday: 'long', month: 'long', day: 'numeric' }) + ' at ' + instant.toLocaleTimeString('en-US', { timeZone: shown, hour: 'numeric', minute: '2-digit', hour12: true, timeZoneName: 'short' });
-    } else {
-      text = new Date(Date.UTC(y, mo - 1, d, 12)).toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
+    var name = clean(params.get('fname')) || clean(params.get('lname'));
+    if (name) thanksEl.textContent = 'Thanks, ' + name + '. ';
+
+    var date = /^(\d{4})-(\d{2})-(\d{2})$/.exec(params.get('date') || '');
+    if (!date) return;
+    var y = Number(date[1]);
+    var mo = Number(date[2]);
+    var d = Number(date[3]);
+    if (mo < 1 || mo > 12 || d < 1 || d > 31) return;
+    var time = /^(\d{1,2}):(\d{2})$/.exec(params.get('time') || '');
+    var zone = params.get('tz') || '';
+    var text = '';
+    var instant = null;
+    try {
+      if (time && Number(time[1]) < 24 && Number(time[2]) < 60) {
+        var shown = validZone(zone) ? zone : CALENDAR_ZONE;
+        instant = slotInstant(y, mo, d, Number(time[1]), Number(time[2]));
+        if (!instant || isNaN(instant.getTime())) return;
+        text = instant.toLocaleDateString('en-US', { timeZone: shown, weekday: 'long', month: 'long', day: 'numeric' }) + ' at ' + instant.toLocaleTimeString('en-US', { timeZone: shown, hour: 'numeric', minute: '2-digit', hour12: true, timeZoneName: 'short' });
+      } else {
+        var day = new Date(Date.UTC(y, mo - 1, d, 12));
+        if (day.getUTCDate() !== d) return;
+        text = day.toLocaleDateString('en-US', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
+      }
+    } catch (e) { text = ''; instant = null; }
+    if (!text || /Invalid/.test(text)) return;
+    whenEl.textContent = text;
+    whenEl.hidden = false;
+    if (instant) {
+      calEl.href = calendarHref(instant);
+      calEl.hidden = false;
     }
-  } catch (e) { text = ''; }
-  if (!text || /Invalid/.test(text)) return;
-  whenEl.textContent = text;
-  whenEl.hidden = false;
+    slotEl.hidden = false;
+  }
+
+  setUpPlayer();
+  setUpSlot();
 })();
 </script>
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b160eaecd02f49b70dc63d8" defer></script>
