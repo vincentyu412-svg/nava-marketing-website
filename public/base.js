@@ -34,6 +34,7 @@ window.gp = (function () {
   var btn = nav && nav.querySelector('.menu');
   if (!btn) return;
   function set(open) { nav.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', open ? 'true' : 'false'); }
+  window.gp.closeMenu = function () { set(false); };
   btn.addEventListener('click', function () { set(!nav.classList.contains('is-open')); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
   document.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });

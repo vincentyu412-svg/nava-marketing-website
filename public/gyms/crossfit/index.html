@@ -26,6 +26,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..800&family=Geist:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/base.css">
 <link rel="stylesheet" href="/inner.css">
+<link rel="stylesheet" href="/booking.css">
 <style>.slot{scroll-margin-top:84px}
 .foot{padding-bottom:56px}
 
@@ -347,6 +348,83 @@ html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;pa
   </div>
 </footer>
 <script src="/base.js"></script>
+<template id="bk-widget-tpl">
+<div class="bk-w" data-book hidden>
+  <p class="bk-demo" data-book-demo hidden><b>Preview</b>Nothing is sent. The times are samples.</p>
+  <ol class="bk-steps" aria-label="Booking steps">
+    <li data-book-step="1"><i aria-hidden="true">1</i>Your details</li>
+    <li data-book-step="2"><i aria-hidden="true">2</i>Pick a time</li>
+  </ol>
+  <p class="bk-sr" role="status" aria-live="polite" data-book-status></p>
+  <form class="bk-form" data-book-form novalidate autocomplete="on" aria-label="Your details">
+    <div class="bk-fields">
+      <div class="bk-f">
+        <label for="book-fname">First name</label>
+        <input class="bk-input" type="text" id="book-fname" name="first_name" autocomplete="given-name" placeholder="John" required aria-describedby="book-fname-err">
+        <span class="bk-err" id="book-fname-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-company">Gym / company name</label>
+        <input class="bk-input" type="text" id="book-company" name="company_name" autocomplete="organization" placeholder="Iron Peak Fitness" required aria-describedby="book-company-err">
+        <span class="bk-err" id="book-company-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-email">Email</label>
+        <input class="bk-input" type="email" id="book-email" name="email" autocomplete="email" inputmode="email" placeholder="john@ironpeakfitness.com" required aria-describedby="book-email-err">
+        <span class="bk-err" id="book-email-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-phone">Phone</label>
+        <input class="bk-input" type="tel" id="book-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567" maxlength="14" required aria-describedby="book-phone-err">
+        <span class="bk-err" id="book-phone-err" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="bk-act">
+      <button class="bk-go" type="submit"><span>Continue</span><i aria-hidden="true">→</i></button>
+      <p class="bk-fine">Takes 30 seconds. Next you pick a time.</p>
+    </div>
+  </form>
+  <div class="bk-pick" data-book-pick hidden>
+    <div class="bk-who">
+      <p><small>Details saved</small><b data-book-who></b></p>
+      <button class="bk-edit" type="button" data-book-edit>Edit</button>
+    </div>
+    <div class="bk-pickhead">
+      <h3 tabindex="-1" data-book-pick-title>Pick a day, <span data-book-fname></span>.</h3>
+      <label class="bk-tz"><span>Times shown in</span><select id="book-tz" aria-label="Your timezone"></select></label>
+    </div>
+    <div class="bk-days" role="group" aria-label="Available days" data-book-days></div>
+    <p class="bk-sr" data-book-times-label>Choose a day to see open times</p>
+    <div class="bk-times" data-book-times></div>
+    <div class="bk-act">
+      <button class="bk-go" type="button" data-book-confirm disabled><span data-book-confirm-label>Pick a time first</span><i aria-hidden="true">→</i></button>
+      <p class="bk-fine" data-book-summary></p>
+    </div>
+  </div>
+  <div class="bk-done" data-book-done tabindex="-1" hidden>
+    <span class="bk-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <h3>You're booked, <span data-book-done-name></span>.</h3>
+    <p class="bk-when" data-book-done-when></p>
+    <p class="bk-fine">This is the preview, so nothing was sent and no call was booked. On the live site this step opens the confirmation page.</p>
+    <button class="bk-edit" type="button" data-book-again>Run the preview again</button>
+  </div>
+</div>
+</template>
+<template id="bk-modal-tpl">
+<dialog class="bk-modal" role="dialog" aria-modal="true" aria-labelledby="bk-modal-title" aria-describedby="bk-modal-sub">
+  <div class="bk-panel bk-stage">
+    <button class="bk-x" type="button" aria-label="Close" data-bk-close><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <div class="bk-head">
+      <h2 class="bk-title" id="bk-modal-title" tabindex="-1">Apply for a spot. <span>Talk to Vincent.</span></h2>
+    </div>
+    <div class="bk-scroll" data-bk-scroll>
+      <p class="bk-sub" id="bk-modal-sub"><img src="/assets/vincent.webp" alt="" width="44" height="44"><span>A free 15-minute call with Vincent on Google Meet. No card, no contract.</span></p>
+      <div class="bk-mount" data-bk-mount></div>
+    </div>
+  </div>
+</dialog>
+</template>
+<script src="/booking.js"></script>
 <script>(function () {
   var section = document.querySelector('.p-gyms-crossfit-board');
   if (!section || !window.gp || gp.calm) return;
