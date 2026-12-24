@@ -743,5 +743,6 @@
 .gp-close--c .qa details[open] i::before,.gp-close--c .qa details[open] i::after{background:#fff}
 .gp-close--c .qa .a{padding:0 26px 24px calc(34px + var(--g))}
 .gp-close--c .qa .a p{max-width:31em;font-size:clamp(16.5px,1.35vw,18px);line-height:1.5;color:#636368;text-wrap:pretty}
+.gp-close--c .qa .a a{color:var(--ink);text-decoration:underline;text-decoration-color:#d42a4a;text-underline-offset:3px}
 .gp-close--c .qa .a strong{font-weight:650;color:var(--ink)}
 

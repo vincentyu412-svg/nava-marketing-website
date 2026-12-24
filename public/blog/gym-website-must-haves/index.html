@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" data-nav="c" data-btn="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gym Website Must-Haves That Book More Visits | GymPropel</title>
+<meta name="description" content="A gym website has one job: get a local visitor to book a visit. Here is what belongs on the homepage, what visitors look for, and how booking should work.">
+<link rel="canonical" href="https://gympropel.com/blog/gym-website-must-haves/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gym Website Must-Haves That Book More Visits | GymPropel">
+<meta property="og:description" content="A gym website has one job: get a local visitor to book a visit. Here is what belongs on the homepage, what visitors look for, and how booking should work.">
+<meta property="og:url" content="https://gympropel.com/blog/gym-website-must-haves/">
+<link rel="alternate" type="application/atom+xml" title="GymPropel blog" href="https://gympropel.com/feed.xml">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="GymPropel">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://gympropel.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GymPropel: Most agencies sell you leads. We get you members.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gympropel.com/assets/og.jpg">
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#06050a">
+<link rel="preload" href="/assets/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/base.css">
+<link rel="stylesheet" href="/inner.css">
+<link rel="stylesheet" href="/booking.css">
+<style>@font-face{font-family:'Inter Tight';font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/inter-tight-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+.slot{scroll-margin-top:84px}
+.foot{padding-bottom:56px}
+
+.nav{position:fixed;top:14px;left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);height:54px;gap:28px;padding:0 9px 0 22px;border-radius:999px;background:rgba(18,18,22,.74);border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 40px -18px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.1);font-size:13.5px;color:#f5f5f7}
+.nav .buy{padding:9px 16px;font-weight:600}
+[data-slot="hero"]>section{padding-top:clamp(104px,14vh,136px)}
+.gp-close--c .strip{top:78px}
+
+main .pill{min-height:56px;justify-content:center;font-weight:600;letter-spacing:-.01em;transition:transform .3s var(--ease),box-shadow .3s ease}
+main .pill:hover{transform:translateY(-2px)}
+main .pill.pill--hot,main .pill.go{gap:14px;padding:0 9px 0 28px;border:0;background:var(--ink);color:var(--bg);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 20px 40px -18px rgba(0,0,0,.6)}
+main .pill.go{background:#f5f5f7;color:#0a0a0c}
+main .pill.pill--hot::after,main .pill.go::after{content:"\2192";display:grid;place-items:center;flex:none;width:38px;height:38px;margin-left:0;border-radius:50%;background:linear-gradient(120deg,#d42a4a,#d4431c);color:#fff;font-size:17px;font-weight:600;transition:transform .3s var(--ease)}
+main .pill.pill--hot:hover::after,main .pill.go:hover::after{transform:translateX(3px)}
+main .pill.pill--line{padding:0 26px;border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);background:color-mix(in srgb,var(--bg) 50%,transparent);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+
+@media (max-width:860px){
+  .nav{width:calc(100% - 24px);gap:14px;padding-left:18px;justify-content:space-between}
+  [data-slot="hero"]>section{padding-top:96px}
+}
+
+html[data-nav="b"] .nav{background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.9);box-shadow:0 18px 44px -20px rgba(30,20,40,.45),inset 0 1px 0 #fff;color:#1d1d1f}
+html[data-nav="b"] .nav .buy{background:#1d1d1f;color:#fff}
+
+html[data-nav="c"] .nav{background:linear-gradient(160deg,rgba(30,26,30,.88),rgba(12,11,14,.84)) padding-box,linear-gradient(120deg,#ff5d78,#ffb07a 35%,rgba(255,255,255,.14) 62%,#e94661) border-box;border:1px solid transparent;box-shadow:0 20px 44px -18px rgba(233,70,97,.5),0 14px 30px -16px #000}
+html[data-nav="c"] .nav .buy{background:linear-gradient(100deg,#ff6f86,#ffb07a);color:#1b0609}
+
+html[data-nav="d"] .nav{gap:0;padding:0;height:48px;background:none;border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-nav="d"] .nav .mark,html[data-nav="d"] .nav .opt,html[data-nav="d"] .nav .buy{display:flex;align-items:center;height:48px;background:rgba(18,18,22,.8);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);opacity:1}
+html[data-nav="d"] .nav .mark{padding:0 20px 0 16px;margin-right:10px;border-radius:999px}
+html[data-nav="d"] .nav .opt{padding:0 15px;color:rgba(245,245,247,.82)}
+html[data-nav="d"] .nav .opt:hover{color:#fff}
+html[data-nav="d"] .nav .mark+.opt{padding-left:24px;border-radius:999px 0 0 999px}
+html[data-nav="d"] .nav .opt:has(+.buy){padding-right:24px;border-radius:0 999px 999px 0}
+html[data-nav="d"] .nav .buy{margin-left:10px;padding:0 22px;border-radius:999px;background:#f5f5f7;color:#000}
+
+html[data-btn="b"] main .pill.pill--hot,html[data-btn="b"] main .pill.go{gap:10px;padding:0 30px;border:1px solid rgba(255,255,255,.28);background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0) 55%),linear-gradient(100deg,#d42a4a,#d4431c);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -10px 18px -10px rgba(90,10,20,.6),0 18px 40px -14px rgba(212,42,74,.75)}
+html[data-btn="b"] main .pill.pill--hot::after,html[data-btn="b"] main .pill.go::after{width:auto;height:auto;background:none;border-radius:0;color:inherit}
+
+html[data-btn="c"] main .pill.pill--hot,html[data-btn="c"] main .pill.go{gap:10px;padding:0 30px;border:1.5px solid transparent;background:linear-gradient(color-mix(in srgb,var(--bg) 78%,transparent),color-mix(in srgb,var(--bg) 78%,transparent)) padding-box,linear-gradient(120deg,#ff5d78,#ffb07a 40%,rgba(255,255,255,.5) 65%,#e94661) border-box;color:var(--ink);box-shadow:0 18px 40px -18px rgba(233,70,97,.6),inset 0 1px 0 rgba(255,255,255,.4)}
+html[data-btn="c"] main .pill.go{background:linear-gradient(rgba(22,20,24,.82),rgba(22,20,24,.82)) padding-box,linear-gradient(120deg,#ff5d78,#ffb07a 40%,rgba(255,255,255,.5) 65%,#e94661) border-box;color:#f5f5f7}
+html[data-btn="c"] main .pill.pill--hot::after,html[data-btn="c"] main .pill.go::after{width:auto;height:auto;background:none;border-radius:0;color:#e94661}
+html[data-btn="c"] main .pill.pill--line{border-color:transparent;background:none;box-shadow:none;padding:0 14px;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--ink) 30%,transparent);text-underline-offset:6px}
+html[data-nav="d"] .nav .opt{background:rgba(18,18,22,.88);-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-nav="d"] .nav .opt+.opt{margin-left:-1px}
+@media (max-width:860px){
+  html[data-nav="d"] .nav .opt{display:none}
+  html[data-nav="d"] .nav .mark{margin-right:0}
+}
+
+.nav{font-family:var(--font);font-size:15px;font-weight:500;letter-spacing:-.012em}
+.nav .mark{font-size:15.5px;font-weight:650;letter-spacing:-.02em}
+.nav .buy{font-weight:600;letter-spacing:-.01em}
+
+.gp-hero--j .tab,.gp-hero--j .trust{display:none}
+html[data-i1="on"] .gp-hero--j .tab{display:flex;align-items:center;gap:8px;position:absolute;left:10px;top:-34px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#7a1730;white-space:nowrap}
+html[data-i1="on"] .gp-hero--j .tab i{width:8px;height:8px;border-radius:50%;background:#d42a4a;box-shadow:0 0 0 4px rgba(212,42,74,.2);animation:hero-j-live 2s ease-in-out infinite}
+@keyframes hero-j-live{50%{box-shadow:0 0 0 8px rgba(212,42,74,0)}}
+html[data-i2="on"] .gp-hero--j .ev::after{display:block;inset:-16px -14px -16px -70px;border-radius:20px;background:linear-gradient(90deg,rgba(255,255,255,.7),rgba(255,255,255,.42));box-shadow:inset 0 1px 0 rgba(255,255,255,.9)}
+html[data-i3="on"] .gp-hero--j h1{counter-reset:step}
+html[data-i3="on"] .gp-hero--j .l{position:relative;counter-increment:step}
+html[data-i3="on"] .gp-hero--j .l::before{content:"0" counter(step);content:"0" counter(step) / "";position:absolute;left:.06em;top:-.2em;font-size:13px;line-height:1;font-weight:700;letter-spacing:.1em;color:#b81d4a}
+html[data-i4="on"] .gp-hero--j .proof{display:none}
+html[data-i4="on"] .gp-hero--j .trust{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 26px;margin-top:clamp(26px,4.5vh,44px);padding-top:20px;border-top:1px solid rgba(29,29,31,.12);font-size:15px;color:#55555b}
+html[data-i4="on"] .gp-hero--j .trust b{color:#1d1d1f;font-weight:650}
+html[data-i4="on"] .gp-hero--j .trust span{font-weight:600;letter-spacing:-.01em}
+html[data-i5="on"] .gp-hero--j .trail{animation:hero-j-float 8s ease-in-out infinite alternate;box-shadow:0 70px 110px -50px rgba(130,20,50,.7),0 30px 50px -30px rgba(130,20,50,.35),inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.3)}
+@keyframes hero-j-float{from{transform:translateY(-5px)}to{transform:translateY(7px)}}
+@media (max-width:1100px){
+  html[data-i1="on"] .gp-hero--j .trail{margin-top:52px}
+  html[data-i3="on"] .gp-hero--j .l::before{font-size:11px;top:-.12em}
+}
+/* hero ideas */
+/*navdrop*/
+html[data-nav] .nav{position:fixed;top:0;left:0;right:0;transform:none;width:auto;max-width:none;height:84px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:0 max(22px,calc((100% - 1328px) / 2));border:0;border-radius:0;background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;pointer-events:none}
+html[data-nav] .nav>*{pointer-events:auto}
+.nav .mark{justify-self:start;display:flex;align-items:center;gap:9px;height:46px;padding:0 16px 0 12px;margin-left:-12px;border-radius:999px;font-size:17px;font-weight:700;letter-spacing:-.03em;color:#f5f5f7;opacity:1;transition:background-color .3s ease}
+.nav .mark svg{width:20px;height:20px}
+.nav.is-scrolled .mark{background:rgba(14,12,16,.82)}
+.nav .navlinks{display:flex;align-items:center;gap:4px;height:50px;padding:0 10px;border-radius:999px;border:1px solid transparent;background:linear-gradient(160deg,rgba(30,26,30,.9),rgba(12,11,14,.86)) padding-box,linear-gradient(120deg,#ff5d78,#ffb07a 35%,rgba(255,255,255,.14) 62%,#e94661) border-box;box-shadow:0 20px 44px -18px rgba(233,70,97,.5),0 14px 30px -16px #000;font-size:15px;font-weight:500;letter-spacing:-.012em}
+.nav .grp{position:relative;display:flex;align-items:center;height:100%}
+.nav .grp .opt{display:flex;align-items:center;gap:7px;height:100%;padding:0 14px;cursor:pointer;color:#f5f5f7;opacity:.86}
+.nav .grp .opt::after{content:"";width:6px;height:6px;margin-top:-3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.6;transition:transform .3s var(--ease)}
+.nav .grp--solo .opt::after{display:none}
+.nav .grp:hover .opt,.nav .grp:focus-within .opt{opacity:1}
+.nav .grp:hover .opt::after,.nav .grp:focus-within .opt::after{transform:translateY(3px) rotate(225deg)}
+.nav .drop{position:absolute;left:50%;top:100%;min-width:230px;padding:8px;border-radius:20px;border:1px solid transparent;background:linear-gradient(160deg,#1e1a1e,#0c0b0e) padding-box,linear-gradient(140deg,#ff5d78,#ffb07a 30%,rgba(255,255,255,.14) 60%,#e94661) border-box;box-shadow:0 30px 60px -24px #000,0 20px 44px -22px rgba(233,70,97,.55);opacity:0;visibility:hidden;transform:translate(-50%,2px);transition:opacity .22s ease,transform .3s var(--ease),visibility 0s .22s}
+.nav .drop::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+.nav .grp:hover .drop,.nav .grp:focus-within .drop{opacity:1;visibility:visible;transform:translate(-50%,12px);transition-delay:0s}
+.nav .drop a{display:block;padding:10px 14px;border-radius:12px;font-size:15px;font-weight:500;white-space:nowrap;color:#d9d2d6;opacity:1}
+.nav .drop a:first-child{font-weight:700;color:#f5f5f7}
+.nav .drop a:hover,.nav .drop a:focus-visible{background:rgba(255,138,92,.16);color:#fff}
+.nav .side{justify-self:end;display:flex;align-items:center;gap:14px}
+.nav .note{display:flex;align-items:center;gap:9px;font-size:12.5px;line-height:1;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#ffb38a;white-space:nowrap}
+.nav .note::before{content:"";width:8px;height:8px;border-radius:50%;background:#ff7a6a;box-shadow:0 0 0 4px rgba(255,122,106,.22)}
+html[data-nav] .nav .buy{display:flex;align-items:center;gap:12px;height:46px;padding:0 6px 0 20px;border-radius:999px;background:#f5f5f7;font-size:15.5px;font-weight:700;letter-spacing:-.02em;color:#16101a;white-space:nowrap;opacity:1;box-shadow:0 14px 30px -14px rgba(0,0,0,.7)}
+.nav .buy i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(100deg,#d42a4a,#e8622c);font-style:normal;font-size:16px;color:#fff}
+.nav>.mark{display:none}
+.nav .navlinks{grid-column:2}
+.nav .side{grid-column:3}
+.nav .navlinks .mark{display:flex;align-items:center;gap:8px;height:100%;margin:0 4px 0 0;padding:0 16px 0 8px;border-radius:0;border-right:1px solid rgba(255,255,255,.16);background:none;font-size:15px;font-weight:700;letter-spacing:-.02em;line-height:1;color:#f5f5f7}
+.nav.is-scrolled .navlinks .mark{background:none}
+.nav .navlinks .mark svg{width:17px;height:17px}
+.nav .menu,.nav .sheet{display:none}
+
+@media (max-width:980px){
+  html[data-nav] .nav{height:76px;grid-template-columns:1fr auto}
+  .nav .navlinks{display:none}
+  html[data-nav] .nav::before{content:"";position:absolute;z-index:-1;left:12px;right:12px;top:10px;height:56px;border-radius:999px;border:1px solid transparent;background:linear-gradient(rgba(16,14,18,.94),rgba(16,14,18,.94)) padding-box,linear-gradient(120deg,rgba(255,93,120,.75),rgba(255,176,122,.4) 35%,rgba(255,255,255,.14) 65%,rgba(233,70,97,.6)) border-box;box-shadow:0 16px 32px -18px #000}
+  html[data-nav] .nav .buy{height:36px;padding:0 15px;gap:0;font-size:14px;line-height:1;background:linear-gradient(100deg,#ff6f86,#ffb07a);color:#1b0609;box-shadow:none}
+  .nav .buy i{display:none}
+  .nav .side{gap:4px;margin-right:-6px}
+  .nav>.mark,.nav.is-scrolled>.mark{display:flex;margin-left:0;padding:0 8px 0 2px;background:none}
+  .nav>.mark{grid-column:1}
+  .nav .side{grid-column:2;height:auto;padding:0;border:0;background:none;box-shadow:none}
+  .nav .menu{position:relative;display:block;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer}
+  .nav .menu i{position:absolute;left:13px;right:13px;top:17px;height:2px;border-radius:2px;background:#f5f5f7;transition:transform .3s var(--ease)}
+  .nav .menu i+i{top:25px}
+  .nav.is-open .menu i{transform:translateY(4px) rotate(45deg)}
+  .nav.is-open .menu i+i{transform:translateY(-4px) rotate(-45deg)}
+  .nav .sheet{position:absolute;left:12px;right:12px;top:calc(100% - 4px);display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;max-height:calc(100vh - 96px);overflow:auto;padding:20px;border-radius:26px;border:1px solid transparent;background:linear-gradient(160deg,#1e1a1e,#0c0b0e) padding-box,linear-gradient(140deg,#ff5d78,#ffb07a 30%,rgba(255,255,255,.14) 60%,#e94661) border-box;box-shadow:0 30px 60px -20px #000;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .22s ease,transform .3s var(--ease),visibility 0s .22s}
+  .nav.is-open .sheet{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+  .nav .sheet b{display:block;margin-bottom:6px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#ff8a9c}
+  .nav .sheet div a{display:block;padding:7px 0;font-size:16px;font-weight:500;color:#f5f5f7;opacity:1}
+  .nav .sheet .pill{grid-column:1/-1;justify-content:center;background:linear-gradient(100deg,#ff6f86,#ffb07a);color:#1b0609;font-weight:700;opacity:1}
+}
+
+@media (max-width:380px){
+  .nav .buy .long{display:none}
+}
+</style>
+<style>.p-blog-gym-website-must-haves-hero.pg-post-hero .in,.p-blog-gym-website-must-haves-body.pg-prose .in{max-width:820px}
+.p-blog-gym-website-must-haves-fig em{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:linear-gradient(100deg,#ff5d78,#ff9a62);font-style:normal;font-size:14px;line-height:1;font-weight:800;color:#1a0508}
+.p-blog-gym-website-must-haves-fig .mpage{padding:clamp(12px,1.8vw,18px);border-radius:18px;background:#f6f1ea;color:#16101a}
+.p-blog-gym-website-must-haves-fig .mpage em{position:absolute;top:-10px;right:-8px;box-shadow:0 0 0 3px #f6f1ea}
+.p-blog-gym-website-must-haves-fig .mpage i{display:block;height:9px;border-radius:9px;background:#dcd2ca}
+.p-blog-gym-website-must-haves-fig .mbar{display:flex;align-items:center;gap:14px}
+.p-blog-gym-website-must-haves-fig .mbar .mlogo{width:56px;height:16px;background:#16101a}
+.p-blog-gym-website-must-haves-fig .mnav{display:flex;gap:10px;margin-left:auto}
+.p-blog-gym-website-must-haves-fig .mnav i{width:34px}
+.p-blog-gym-website-must-haves-fig .mcta{display:inline-block;padding:8px 13px;border-radius:999px;background:#d42a4a;font-size:12.5px;line-height:1;font-weight:700;white-space:nowrap;color:#fff}
+.p-blog-gym-website-must-haves-fig .mhero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(12px,2.4vw,24px);align-items:stretch;margin-top:14px}
+.p-blog-gym-website-must-haves-fig .txt{position:relative;padding:clamp(6px,1.6vw,18px) 0}
+.p-blog-gym-website-must-haves-fig .txt .h{height:clamp(14px,2.2vw,20px);width:88%;background:#16101a}
+.p-blog-gym-website-must-haves-fig .txt .h.s{width:62%;margin-top:8px}
+.p-blog-gym-website-must-haves-fig .txt .t{width:74%;margin-top:14px}
+.p-blog-gym-website-must-haves-fig .mcta.big{margin-top:16px;padding:11px 16px;font-size:13.5px}
+.p-blog-gym-website-must-haves-fig .mpage .txt em{top:0;right:0}
+.p-blog-gym-website-must-haves-fig .mpage .txt em.two{top:auto;bottom:clamp(8px,1.8vw,20px)}
+.p-blog-gym-website-must-haves-fig .mphoto{position:relative;display:grid;place-items:center;min-height:118px;border-radius:12px;background:#e7ddd4;color:#b3a69d}
+.p-blog-gym-website-must-haves-fig .mphoto svg{width:44%;max-width:96px;height:auto}
+.p-blog-gym-website-must-haves-fig .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.p-blog-gym-website-must-haves-fig .trio div{position:relative;display:grid;gap:7px;padding:12px;border-radius:12px;background:#fff}
+.p-blog-gym-website-must-haves-fig .trio b{font-size:12.5px;line-height:1;letter-spacing:-.01em}
+.p-blog-gym-website-must-haves-fig .trio i{height:7px}
+.p-blog-gym-website-must-haves-fig .trio i:last-of-type{width:60%}
+.p-blog-gym-website-must-haves-fig .key{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 26px;margin-top:22px}
+.p-blog-gym-website-must-haves-fig .key div{display:flex;align-items:flex-start;gap:12px}
+.p-blog-gym-website-must-haves-fig .key span{font-size:14.5px;line-height:1.4;color:#b6aeb5}
+.p-blog-gym-website-must-haves-fig .key b{display:block;margin-bottom:2px;font-size:17px;line-height:1.15;letter-spacing:-.03em;color:#f5f5f7}
+@media (max-width:700px){
+  .p-blog-gym-website-must-haves-fig .key{grid-template-columns:1fr}
+  .p-blog-gym-website-must-haves-fig .mnav{display:none}
+  .p-blog-gym-website-must-haves-fig .mbar .mcta{margin-left:auto}
+  .p-blog-gym-website-must-haves-fig .trio{gap:6px}
+  .p-blog-gym-website-must-haves-fig .trio div{padding:10px 8px}
+  .p-blog-gym-website-must-haves-fig .trio b{font-size:11.5px}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gympropel.com/#org","name":"GymPropel","alternateName":"Gym Propel","legalName":"GymPropel LLC","sameAs":["https://www.google.com/maps?cid=11840351841913292699"],"url":"https://gympropel.com/","email":"vincent@gympropel.com","logo":{"@type":"ImageObject","url":"https://gympropel.com/assets/apple-touch-icon.png","width":180,"height":180},"image":"https://gympropel.com/assets/og.jpg","description":"Gym marketing agency for independently owned gyms and studios across the USA and Canada: CrossFit, HIIT, bootcamp and strength gyms, plus Pilates and yoga studios.","knowsAbout":["Gym marketing","Gym lead generation","Facebook advertising for gyms","Lead follow-up","Gym websites"],"founder":{"@type":"Person","@id":"https://gympropel.com/about/#vincent","name":"Vincent","jobTitle":"Founder","url":"https://gympropel.com/about/","image":"https://gympropel.com/assets/vincent.webp","worksFor":{"@id":"https://gympropel.com/#org"}},"areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"Canada"}]},{"@type":"WebSite","@id":"https://gympropel.com/#site","url":"https://gympropel.com/","name":"GymPropel","alternateName":["Gym Propel","gympropel.com"],"inLanguage":"en","publisher":{"@id":"https://gympropel.com/#org"}},{"@type":"WebPage","@id":"https://gympropel.com/blog/gym-website-must-haves/","url":"https://gympropel.com/blog/gym-website-must-haves/","name":"Gym Website Must-Haves That Book More Visits | GymPropel","description":"A gym website has one job: get a local visitor to book a visit. Here is what belongs on the homepage, what visitors look for, and how booking should work.","isPartOf":{"@id":"https://gympropel.com/#site"},"about":{"@id":"https://gympropel.com/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://gympropel.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://gympropel.com/blog/"},{"@type":"ListItem","position":3,"name":"Gym website must-haves","item":"https://gympropel.com/blog/gym-website-must-haves/"}]},{"@type":"BlogPosting","headline":"What a gym website needs to turn visitors into booked visits","description":"A gym website has one job: get a local visitor to book a visit. Here is what belongs on the homepage, what visitors look for, and how booking should work.","datePublished":"2026-12-24","dateModified":"2026-12-24","image":{"@type":"ImageObject","url":"https://gympropel.com/assets/og.jpg","width":1200,"height":630},"mainEntityOfPage":"https://gympropel.com/blog/gym-website-must-haves/","author":{"@id":"https://gympropel.com/#org"},"publisher":{"@id":"https://gympropel.com/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What should be on a gym website homepage?","acceptedAnswer":{"@type":"Answer","text":"A headline that says what you offer and where, one clear button to book a visit, real photos of your members and coaches, your schedule and location, and reviews from local people."}},{"@type":"Question","name":"Should a gym put prices on its website?","acceptedAnswer":{"@type":"Answer","text":"That is your call. If you leave prices off, say plainly how someone finds out, so the question does not become a reason to leave. What matters most is that booking a visit is easier than hunting for a price."}},{"@type":"Question","name":"How do I know if my gym website is working?","acceptedAnswer":{"@type":"Answer","text":"Count booked visits that came from the site, not page views. Then try it yourself on a phone: time how long it takes to book a visit from the homepage, and see how soon your gym replies."}}]}]}</script>
+</head>
+<body class="pg" data-page="blog-gym-website-must-haves">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="mark" href="/" aria-label="GymPropel home"><svg viewBox="12 10 40 46" aria-hidden="true"><path d="M15 27.5 32 12l17 15.5-4.6 5L32 21.2 19.6 32.5z" fill="#ff5d78"/><path d="M15 38.5 32 23l17 15.5-4.6 5L32 32.2 19.6 43.5z" fill="#ff5d78" opacity=".65"/><path d="M15 49.5 32 34l17 15.5-4.6 5L32 43.2 19.6 54.5z" fill="#ff5d78" opacity=".35"/></svg>GymPropel</a>
+  <div class="navlinks">
+  <a class="mark mark--in" href="/" aria-label="GymPropel home"><svg viewBox="12 10 40 46" aria-hidden="true"><path d="M15 27.5 32 12l17 15.5-4.6 5L32 21.2 19.6 32.5z" fill="#ff5d78"/><path d="M15 38.5 32 23l17 15.5-4.6 5L32 32.2 19.6 43.5z" fill="#ff5d78" opacity=".65"/><path d="M15 49.5 32 34l17 15.5-4.6 5L32 43.2 19.6 54.5z" fill="#ff5d78" opacity=".35"/></svg>GymPropel</a>
+  <div class="grp"><a class="opt" href="/services/">Services</a><div class="drop"><a href="/services/">The whole system</a><a href="/services/meta-ads/">Meta ads</a><a href="/services/instagram-ads/">Instagram ads</a><a href="/services/google-ads/">Google ads</a><a href="/services/websites/">Websites</a><a href="/services/lead-follow-up/">Lead follow-up</a><a href="/services/automation/">Reminders</a><a href="/services/sign-ups/">Sign-ups</a><a href="/services/seo/">Local SEO</a></div></div>
+  <div class="grp"><span class="opt" tabindex="0">Studios</span><div class="drop"><a href="/gyms/crossfit/">CrossFit</a><a href="/gyms/hiit/">HIIT</a><a href="/gyms/bootcamp/">Bootcamp</a><a href="/gyms/pilates-yoga/">Pilates and yoga</a></div></div>
+  <div class="grp grp--solo"><a class="opt" href="/case-studies/">Results</a></div>
+  <div class="grp grp--solo"><a class="opt" href="/offer/">Offer</a></div>
+  <div class="grp"><a class="opt" href="/about/">About</a><div class="drop"><a href="/about/">About GymPropel</a><a href="/process/">How it works</a><a href="/faq/">FAQ</a><a href="/blog/">Blog</a></div></div>
+  </div>
+  <div class="side"><a class="buy" href="/book/" aria-label="Apply for a spot"><span class="lbl">Apply<span class="long"> for a spot</span></span><i aria-hidden="true">→</i></a><button class="menu" type="button" aria-label="Menu" aria-expanded="false"><i></i><i></i></button></div>
+  <nav class="sheet" aria-label="All pages"><div><b>Services</b><a href="/services/">The whole system</a><a href="/services/meta-ads/">Meta ads</a><a href="/services/instagram-ads/">Instagram ads</a><a href="/services/google-ads/">Google ads</a><a href="/services/websites/">Websites</a><a href="/services/lead-follow-up/">Lead follow-up</a><a href="/services/automation/">Reminders</a><a href="/services/sign-ups/">Sign-ups</a><a href="/services/seo/">Local SEO</a></div><div><b>Studios</b><a href="/gyms/crossfit/">CrossFit</a><a href="/gyms/hiit/">HIIT</a><a href="/gyms/bootcamp/">Bootcamp</a><a href="/gyms/pilates-yoga/">Pilates and yoga</a></div><div><b>Results</b><a href="/case-studies/">All results</a></div><div><b>Offer</b><a href="/offer/">The VIP 15-Day Test Drive</a></div><div><b>About</b><a href="/about/">About GymPropel</a><a href="/process/">How it works</a><a href="/faq/">FAQ</a><a href="/blog/">Blog</a></div><a class="pill pill--hot" href="/book/">Apply for a spot</a></nav>
+</header>
+<main id="main">
+<nav class="pg-crumbs narrow" aria-label="Breadcrumb"><div class="in"><a href="/">Home</a><i aria-hidden="true">/</i><a href="/blog/">Blog</a><i aria-hidden="true">/</i><span aria-current="page">Gym website must-haves</span></div></nav>
+<section class="pg-hero pg-post-hero p-blog-gym-website-must-haves-hero">
+  <div class="in">
+    <span class="pg-eyebrow">Websites</span>
+    <h1>What a gym website needs to turn visitors into booked visits</h1>
+    <p class="lead">A gym website has one job: get a local visitor to book a visit. It has to say what you offer and where, show real people, load fast on a phone, and put one clear way to book on every screen.</p>
+    <p class="pg-post-meta"><time datetime="2026-12-24">December 24, 2026</time><span>5 min read</span></p>
+  </div>
+</section>
+<section class="light pg-prose p-blog-gym-website-must-haves-body">
+  <div class="in">
+    <p>Most gym websites are built like brochures. They have a page about the philosophy, a page for every program, a gallery, a blog nobody updates, and a "Contact us" link in the corner. They look fine and they book very few visits.</p>
+    <p>A website that works is simpler than that. It treats every visitor as someone who is nearly ready to come in and removes the reasons not to. Here is what it needs.</p>
+
+    <h2>What is a gym website actually for?</h2>
+    <p>Think about who lands on it. They saw an ad, searched for a gym in your town, or heard your name from a friend. They are on their phone. They have a minute or two, and they want to answer three questions: is this for someone like me, is it close, and what do I do next?</p>
+    <p>Your site succeeds when that person books a visit. It fails when they close the tab to "look later". Every choice about the page should be judged against that.</p>
+
+    <figure class="pg-figure p-blog-gym-website-must-haves-fig">
+      <div class="mpage" aria-hidden="true">
+        <div class="mbar"><i class="mlogo"></i><span class="mnav"><i></i><i></i><i></i></span><span class="mcta">Book a visit</span></div>
+        <div class="mhero">
+          <div class="txt"><i class="h"></i><i class="h s"></i><i class="t"></i><span class="mcta big">Book a visit</span><em>1</em><em class="two">2</em></div>
+          <div class="mphoto"><svg viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="14" r="6"/><path d="M8 40c0-9 6-14 14-14s14 5 14 14"/><circle cx="45" cy="18" r="5"/><path d="M40 28c8-2 16 3 16 12"/></svg><em>3</em></div>
+        </div>
+        <div class="trio">
+          <div><b>Schedule</b><i></i><i></i><i></i><em>4</em></div>
+          <div><b>Find us</b><i></i><i></i><i></i></div>
+          <div><b>Reviews</b><i></i><i></i><i></i><em>5</em></div>
+        </div>
+      </div>
+      <div class="key">
+        <div><em>1</em><span><b>A headline with a place in it</b>What you offer, who it is for and which town.</span></div>
+        <div><em>2</em><span><b>One button, repeated</b>The same action at the top, in the middle and at the end.</span></div>
+        <div><em>3</em><span><b>Real people</b>Your members and coaches, not stock models.</span></div>
+        <div><em>4</em><span><b>Schedule and location</b>When classes run, where you are and where to park.</span></div>
+        <div><em>5</em><span><b>Local reviews</b>Words from people in the visitor's own town.</span></div>
+      </div>
+      <figcaption>A simplified homepage. Five parts do the work, and the rest is detail.</figcaption>
+    </figure>
+
+    <h2>What should be at the top of the homepage?</h2>
+    <p>The first screen decides whether people stay. It needs three things and nothing else.</p>
+    <ul>
+      <li><strong>A plain headline.</strong> Say what you do, who it is for and where. "Strength and conditioning classes for busy adults in Springfield" works better than "Unleash your potential", because it answers a question.</li>
+      <li><strong>One button.</strong> It should say what happens when you tap it, such as "Book a visit". If the top of the page offers five equal choices, people often pick none.</li>
+      <li><strong>A real photo.</strong> Show an actual class at your gym, with people who look like the visitor.</li>
+    </ul>
+    <p>The words and photos depend on what you run. A CrossFit gym usually has to show beginners that they are welcome. A Pilates or yoga studio is selling a calmer room to a different person. The structure stays the same.</p>
+
+    <h2>What should a gym website include?</h2>
+    <p>Once someone is interested, they go looking for reasons to trust you. Put these within a scroll or two of the top:</p>
+    <ul>
+      <li><strong>Photos of members and coaches.</strong> Stock photos tell people nothing about your gym. A slightly imperfect picture of a real class does more than a perfect one of a model.</li>
+      <li><strong>The schedule.</strong> If your class times do not fit their day, they need to know before they book, and so do you.</li>
+      <li><strong>Where you are.</strong> Give the address, a map and a line about parking. For a local business, "is it close?" is a big part of the decision.</li>
+      <li><strong>What a first visit is like.</strong> A few sentences on what happens, how long it takes and what to bring. This calms nerves.</li>
+      <li><strong>Reviews.</strong> Real ones, with names, from people in your town.</li>
+    </ul>
+    <p>Many visitors will also look for prices. Whether you list them is up to you. If you do not, say plainly how they find out. To see it on real gyms, look at the <a href="/services/websites/#sites">gym and studio websites we have built</a>.</p>
+
+    <h2>How should booking work?</h2>
+    <p>Booking should take under a minute on a phone. That means one main action across the whole site, a short form that asks only for what you need, and a real time on your calendar at the end.</p>
+    <p>Avoid making "Contact us" the only route. A contact form asks the visitor to write a message and then wait for you. A booking gives them a time and a place.</p>
+    <p>Then comes the part the website cannot do alone. The moment someone books or fills in a form, they should hear from your gym. A site that collects details into an inbox nobody checks until Monday is losing people it already won. We explain why in <a href="/blog/how-fast-to-reply-to-gym-leads/">how fast a gym should reply to a new lead</a>.</p>
+
+    <h2>Does your gym website work on a phone?</h2>
+    <p>Assume your visitor is on a phone, because people who tap an ad or search on the go are. Check your own site there, on mobile data and not on the gym wifi.</p>
+    <ul>
+      <li><strong>It loads quickly.</strong> Huge photos and background videos are the usual cause when it does not.</li>
+      <li><strong>The button is easy to hit with a thumb</strong> and visible without scrolling.</li>
+      <li><strong>Your phone number and address can be tapped</strong> to call or open a map.</li>
+      <li><strong>Nothing covers the page.</strong> Pop-ups that fill a small screen send people away.</li>
+    </ul>
+
+    <h2>How do people find your gym website in the first place?</h2>
+    <p>A good page is no use if nobody reaches it. Two sources matter most for a local gym. The first is paid ads, which bring people who were not looking. The second is Google, which brings people who are.</p>
+    <p>To be found on Google Search and Maps, make sure your gym's name, address and phone number are the same everywhere they appear, name your town and what you offer in your page titles and headings, and ask every member for a review, not only the happy ones. Start with your <a href="/blog/google-business-profile-for-gyms/">Google Business Profile</a>. That work is called <a href="/services/seo/">local SEO</a>, and it builds slowly, so start early.</p>
+
+    <div class="pg-takeaway"><b>The short version</b><p>Say what you offer and where. Show real people. Put one button to book a visit at the top and repeat it down the page. Give the schedule, the location and reviews. Make booking take under a minute on a phone, and reply to everyone who books within minutes.</p></div>
+
+    <p>If your current site is more brochure than booking tool, this is something GymPropel builds: a <a href="/services/websites/">fast gym website built to book visits</a>, connected to the follow-up that comes after. The <a href="/offer/">VIP 15-Day Test Drive</a> is how we start with a new gym: our fee is $0 for 15 days. Limited spots, and one gym per market.</p>
+  </div>
+</section>
+
+<section class="pg-faq light" id="faq">
+  <div class="in">
+    <div class="pg-head"><h2>Questions, <span class="grad">answered.</span></h2><p class="sub">Anything else, bring it to the call. Just not your card.</p></div>
+    <div class="qa">
+      <details name="pg-faq" open><summary><span class="q">What should be on a gym website homepage?</span><i aria-hidden="true"></i></summary><div class="a"><p>A headline that says what you offer and where, one clear button to book a visit, real photos of your members and coaches, your schedule and location, and reviews from local people.</p></div></details>
+      <details name="pg-faq"><summary><span class="q">Should a gym put prices on its website?</span><i aria-hidden="true"></i></summary><div class="a"><p>That is your call. If you leave prices off, say plainly how someone finds out, so the question does not become a reason to leave. What matters most is that booking a visit is easier than hunting for a price.</p></div></details>
+      <details name="pg-faq"><summary><span class="q">How do I know if my gym website is working?</span><i aria-hidden="true"></i></summary><div class="a"><p>Count booked visits that came from the site, not page views. Then try it yourself on a phone: time how long it takes to book a visit from the homepage, and see how soon your gym replies.</p></div></details>
+    </div>
+    <a class="pg-link" href="/faq/">Every question, answered</a>
+  </div>
+</section>
+<section class="pg-next">
+  <div class="in">
+    <h2>Keep exploring.</h2>
+    <div class="cards"><a class="card" href="/services/websites/"><b>Websites</b><span>A fast site built to book visits.</span></a><a class="card" href="/services/seo/"><b>Local SEO</b><span>Found on Google Search and Maps.</span></a><a class="card" href="/blog/facebook-ads-for-gyms/"><b>Facebook ads for gyms: what to run, who to show it to, and what happens after the click</b><span>One clear offer, shown to people within driving distance, with a fast reply ready before the first lead arrives.</span></a></div>
+  </div>
+</section>
+<section class="pg-cta">
+  <div class="panel">
+    <h2>Your first 15 days are free.</h2>
+    <p>Our fee is $0 for 15 days, counted from the day your ads go live. No card. No contract.</p>
+    <div class="row"><a class="pill pill--hot" href="/book/">Apply for a spot</a><span class="scarce"><i></i>Limited spots. One gym per market.</span></div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="in">
+    <div><h3>Services</h3><a href="/services/">The system</a><a href="/services/meta-ads/">Meta ads</a><a href="/services/instagram-ads/">Instagram ads</a><a href="/services/google-ads/">Google ads</a><a href="/services/websites/">Websites</a><a href="/services/lead-follow-up/">Lead follow-up</a><a href="/services/automation/">Reminders</a><a href="/services/sign-ups/">Sign-ups</a><a href="/services/seo/">Local SEO</a></div>
+    <div><h3>Studios</h3><a href="/gyms/crossfit/">CrossFit</a><a href="/gyms/hiit/">HIIT</a><a href="/gyms/bootcamp/">Bootcamp</a><a href="/gyms/pilates-yoga/">Pilates and yoga</a></div>
+    <div><h3>Company</h3><a href="/about/">About</a><a href="/offer/">The Test Drive</a><a href="/process/">Process</a><a href="/case-studies/">Results</a><a href="/blog/">Blog</a><a href="/faq/">FAQ</a></div>
+    <div><h3>Start</h3><a href="/book/">Apply for a spot</a><a href="/offer/">VIP 15-Day Test Drive</a></div>
+    <div class="legal"><span>© 2026 GymPropel. Gym marketing agency.</span><a href="/privacy-policy/">Privacy policy</a><a href="/terms-of-service/">Terms of service</a></div>
+  </div>
+</footer>
+<script src="/base.js"></script>
+<template id="bk-widget-tpl">
+<div class="bk-w" data-book hidden>
+  <p class="bk-demo" data-book-demo hidden><b>Preview</b>Nothing is sent. The times are samples.</p>
+  <ol class="bk-steps" aria-label="Booking steps">
+    <li data-book-step="1"><i aria-hidden="true">1</i>Your details</li>
+    <li data-book-step="2"><i aria-hidden="true">2</i>Pick a time</li>
+  </ol>
+  <p class="bk-sr" role="status" aria-live="polite" data-book-status></p>
+  <form class="bk-form" data-book-form novalidate autocomplete="on" aria-label="Your details">
+    <div class="bk-fields">
+      <div class="bk-f">
+        <label for="book-fname">First name</label>
+        <input class="bk-input" type="text" id="book-fname" name="first_name" autocomplete="given-name" placeholder="John" required aria-describedby="book-fname-err">
+        <span class="bk-err" id="book-fname-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-company">Gym / company name</label>
+        <input class="bk-input" type="text" id="book-company" name="company_name" autocomplete="organization" placeholder="Iron Peak Fitness" required aria-describedby="book-company-err">
+        <span class="bk-err" id="book-company-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-email">Email</label>
+        <input class="bk-input" type="email" id="book-email" name="email" autocomplete="email" inputmode="email" placeholder="john@ironpeakfitness.com" required aria-describedby="book-email-err">
+        <span class="bk-err" id="book-email-err" aria-live="polite"></span>
+      </div>
+      <div class="bk-f">
+        <label for="book-phone">Phone</label>
+        <input class="bk-input" type="tel" id="book-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(555) 123-4567" maxlength="14" required aria-describedby="book-phone-err">
+        <span class="bk-err" id="book-phone-err" aria-live="polite"></span>
+      </div>
+    </div>
+    <div class="bk-act">
+      <button class="bk-go" type="submit"><span>Continue</span><i aria-hidden="true">→</i></button>
+      <p class="bk-fine">Takes 30 seconds. Next you pick a time.</p>
+    </div>
+  </form>
+  <div class="bk-pick" data-book-pick hidden>
+    <div class="bk-who">
+      <p><small>Details saved</small><b data-book-who></b></p>
+      <button class="bk-edit" type="button" data-book-edit>Edit</button>
+    </div>
+    <div class="bk-pickhead">
+      <h3 tabindex="-1" data-book-pick-title>Pick a day, <span data-book-fname></span>.</h3>
+      <label class="bk-tz"><span>Times shown in</span><select id="book-tz" aria-label="Your timezone"></select></label>
+    </div>
+    <div class="bk-days" role="group" aria-label="Available days" data-book-days></div>
+    <p class="bk-sr" data-book-times-label>Choose a day to see open times</p>
+    <div class="bk-times" data-book-times></div>
+    <div class="bk-act">
+      <button class="bk-go" type="button" data-book-confirm disabled><span data-book-confirm-label>Pick a time first</span><i aria-hidden="true">→</i></button>
+      <p class="bk-fine" data-book-summary></p>
+    </div>
+  </div>
+  <div class="bk-done" data-book-done tabindex="-1" hidden>
+    <span class="bk-tick" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <h3>You're booked, <span data-book-done-name></span>.</h3>
+    <p class="bk-when" data-book-done-when></p>
+    <p class="bk-fine">This is the preview, so nothing was sent and no call was booked. On the live site this step opens the confirmation page.</p>
+    <button class="bk-edit" type="button" data-book-again>Run the preview again</button>
+  </div>
+</div>
+</template>
+<template id="bk-modal-tpl">
+<dialog class="bk-modal" role="dialog" aria-modal="true" aria-labelledby="bk-modal-title" aria-describedby="bk-modal-sub">
+  <div class="bk-panel bk-stage">
+    <button class="bk-x" type="button" aria-label="Close" data-bk-close><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+    <div class="bk-head">
+      <h2 class="bk-title" id="bk-modal-title" tabindex="-1">Apply for a spot. <span>Talk to Vincent.</span></h2>
+    </div>
+    <div class="bk-scroll" data-bk-scroll>
+      <p class="bk-sub" id="bk-modal-sub"><img src="/assets/vincent-336.webp" alt="" width="44" height="44"><span>A free 15-minute call with Vincent on Google Meet. No card, no contract.</span></p>
+      <div class="bk-mount" data-bk-mount></div>
+    </div>
+  </div>
+</dialog>
+</template>
+<script src="/booking.js"></script>
+<script></script>
+<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b160eaecd02f49b70dc63d8" defer></script>
+</body>
+</html>
